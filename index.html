@@ -8,33 +8,72 @@
 <title>Safwan Majeed / Workbench</title>
 <style>
 :root{--paper:#f5f2e9;--ink:#23251e;--sub:#55574e;--line:#c8c6b9;--blue:#2447d4;--blue-dark:#1835b3;--pale:#e8e9f8;--white:#fffef8;--orange:#ab451e;--mono:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 var(--sans);-webkit-font-smoothing:antialiased}h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button,input{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}button,a,input{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--blue)}button{border-radius:0}button svg,a svg{vertical-align:middle}svg{display:block;max-width:100%}.wrap{width:min(1216px,calc(100% - 96px));margin:auto}.mono{font:11px/1.5 var(--mono);letter-spacing:.055em}.label{font:11px/1.5 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--sub)}.link{font-size:13px;font-weight:bold;color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.skip{position:absolute;left:-9999px;top:0;background:white;padding:12px;z-index:20}.skip:focus{left:12px}.top{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}.top-inner{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:20px}.signature{display:flex;align-items:center;gap:10px;font-weight:bold;letter-spacing:-.04em;font-size:16px}.stamp{display:grid;place-items:center;width:31px;height:31px;border:1px solid var(--ink);font:12px var(--mono);letter-spacing:-.08em;transform:rotate(-5deg);background:var(--paper)}.nav{display:flex;gap:26px;align-items:center;font-size:13px}.nav a{white-space:nowrap}.nav a:last-child{color:var(--blue);font-weight:bold}.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(235px,300px);gap:70px;align-items:end;padding:65px 0 52px}.intro h1{font-size:clamp(62px,9.2vw,123px);line-height:.88;letter-spacing:-.088em;font-weight:700;margin:22px 0 25px}.intro h1 em{font:italic 400 .84em/.95 var(--serif);letter-spacing:-.08em;color:var(--blue);display:block;margin-top:7px}.intro .bio{font-size:18px;max-width:670px;line-height:1.52;color:var(--sub)}.margin-note{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:17px 0 20px;position:relative}.margin-note:before{content:'';position:absolute;width:7px;height:7px;border:1px solid var(--blue);background:var(--paper);right:0;top:-4px}.margin-note .loc{font-size:14px;font-weight:bold;margin:8px 0}.margin-note p{font-size:13px;color:var(--sub);line-height:1.65}.margin-note .jump{display:inline-block;margin-top:16px;font:12px var(--mono);color:var(--blue);font-weight:bold}.section-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}.section-head h2{font:700 17px/1.2 var(--sans);letter-spacing:-.025em}.section-head .label{color:var(--blue)}.index-grid{display:grid;grid-template-columns:258px minmax(0,1fr);border-bottom:1px solid var(--ink)}.project-index{padding:18px 19px 22px 0;border-right:1px solid var(--line)}.project-index .label{margin:6px 0 12px}.project-tabs{display:grid;gap:0}.project-tab{border:0;border-top:1px solid var(--line);background:transparent;text-align:left;display:grid;grid-template-columns:34px 1fr 14px;gap:9px;padding:16px 8px 16px 0;width:100%;align-items:center;position:relative}.project-tab:last-child{border-bottom:1px solid var(--line)}.project-tab .num{font:12px var(--mono);color:var(--sub)}.project-tab .arrow{font-size:16px;color:var(--sub);text-align:right}.project-tab b{font-size:20px;letter-spacing:-.045em;display:block;line-height:1.2}.project-tab small{font-size:11px;color:var(--sub);display:block;margin-top:5px}.project-tab[aria-selected="true"]{color:var(--blue);background:#e9e9f3;padding-left:10px;box-shadow:inset 3px 0 var(--blue)}.project-tab[aria-selected="true"] .num,.project-tab[aria-selected="true"] .arrow{color:var(--blue)}.project-tab:hover:not([aria-selected="true"]){background:#eeece2}.index-note{font:13px/1.65 var(--serif);color:var(--sub);margin-top:19px;padding-right:12px}.project-panel{min-width:0;padding:25px 0 27px 29px}.project-panel[hidden]{display:none}.panel-head{display:flex;justify-content:space-between;align-items:start;gap:20px;margin-bottom:18px}.panel-head h3{font-size:clamp(32px,4.5vw,52px);letter-spacing:-.06em;line-height:1;margin:6px 0 10px}.panel-head .summary{font-size:15px;line-height:1.55;color:var(--sub);max-width:620px}.source-link{border:1px solid var(--ink);padding:9px 12px;font:12px var(--mono);font-weight:bold;white-space:nowrap;display:block;margin-top:3px}.source-link:hover{background:var(--ink);color:var(--paper);text-decoration:none}.experiment{background:var(--white);border:1px solid var(--ink);min-width:0}.exp-top{height:39px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:0 14px}.exp-top .label{color:var(--ink);font-weight:600}.exp-top .mono{color:var(--sub);font-size:10px}.exp-body{padding:20px;min-width:0}.experiment-footer{display:flex;justify-content:space-between;gap:14px;align-items:start;padding:9px 14px;border-top:1px solid var(--line);color:var(--sub);font:10px/1.55 var(--mono)}.experiment-footer a{text-decoration:underline;text-underline-offset:2px;white-space:nowrap}.model-exp{display:grid;grid-template-columns:1fr .92fr;gap:25px}.model-left{min-width:0}.model-right{min-width:0;border-left:1px solid var(--line);padding-left:22px}.exp-label{font:10px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--sub);margin:0 0 9px}.switch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--ink);margin:12px 0 15px}.switch button{border:0;border-right:1px solid var(--ink);background:transparent;font:12px var(--mono);font-weight:bold;padding:11px 3px;min-width:0}.switch button:last-child{border-right:0}.switch button[aria-pressed="true"]{background:var(--blue);color:white}.switch button:hover:not([aria-pressed="true"]){background:var(--pale)}.metric{display:flex;align-items:baseline;gap:9px;margin-top:7px}.metric strong{font-size:43px;line-height:1;font-weight:700;letter-spacing:-.07em;font-variant-numeric:tabular-nums}.metric small{font:11px var(--mono);color:var(--sub)}.bargraph{height:31px;margin-top:13px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(20% - 1px),#d1d1c5 calc(20% - 1px),#d1d1c5 20%);border-bottom:1px solid var(--line);padding:3px 0 7px;position:relative}.bargraph i{display:block;height:100%;width:41.51%;background:var(--blue);transition:width .35s ease;min-width:2px}.axis{display:flex;justify-content:space-between;font:10px var(--mono);color:var(--sub);margin-top:5px}.model-savings{font-size:12px;color:var(--sub);margin-top:11px;min-height:34px}.schematic{width:100%;height:auto;min-height:130px;max-height:180px}.model-right .note{font-size:12px;color:var(--sub);margin-top:6px}.model-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:13px}.model-bottom .link{font-size:12px}.project-detail{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:start;margin-top:17px;font-size:13px;color:var(--sub)}.project-detail p{max-width:660px}.stack{font:11px/1.6 var(--mono);color:var(--ink);text-align:right;max-width:180px}.audio-exp{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}.page-sheet{border:1px solid var(--line);padding:16px 15px 11px;background:#f5f1e5;min-width:0}.page-sheet .label{font-size:9px}.page-sheet h4{font:25px/1.2 var(--serif);font-weight:400;letter-spacing:-.03em;margin:8px 0 9px}.reading-line{display:block;width:100%;text-align:left;padding:7px 5px;background:none;border:0;font:14px/1.48 var(--serif);border-left:3px solid transparent}.reading-line[aria-pressed="true"]{background:#e2e7fc;border-left-color:var(--blue)}.reading-line:hover{background:#e9e7dc}.audio-controls{display:flex;flex-direction:column;justify-content:space-between;gap:11px;min-width:0;padding:3px 0}.wave{height:53px;display:flex;gap:3px;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line);padding:3px 0}.wave i{width:3px;height:var(--h);background:#9f9f95;flex:1;max-width:4px;min-width:2px}.wave i.read{background:var(--blue)}.wave.playing i{animation:wave .78s alternate infinite;animation-delay:var(--d)}@keyframes wave{to{height:calc(var(--h) * .45)}}.control-row{display:flex;align-items:center;gap:9px}.control-row button{border:1px solid var(--ink);background:transparent;font:12px var(--mono);height:37px;min-width:37px;padding:0 9px}.control-row .play{background:var(--blue);color:white;border-color:var(--blue);font-weight:bold;flex:1;white-space:nowrap}.control-row button:hover:not(:disabled){outline:1px solid var(--ink);outline-offset:1px}.audio-status{font-size:12px;color:var(--sub);min-height:38px}.audio-progress{display:flex;gap:3px;height:4px}.audio-progress span{height:4px;background:#d4d2c7;flex:1}.audio-progress span.active{background:var(--blue)}.search-exp{display:grid;grid-template-columns:1fr .82fr;gap:22px}.search-form{display:flex;border:1px solid var(--ink);margin-top:9px}.search-form input{border:0;min-width:0;flex:1;padding:10px 10px;background:white;font-size:14px}.search-form button{background:var(--blue);color:white;border:0;border-left:1px solid var(--ink);padding:0 12px;font-size:13px;font-weight:bold}.search-examples{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.search-examples button{border:1px solid var(--line);background:none;font-size:12px;padding:3px 8px}.search-examples button:hover{background:var(--pale);border-color:var(--blue)}.search-output{min-width:0;border-left:1px solid var(--line);padding-left:20px}.result-entry{border-top:1px solid var(--line);padding:9px 0}.result-entry:last-child{border-bottom:1px solid var(--line)}.result-entry .ar{font:22px/1.5 Arial,sans-serif;display:block}.result-entry .en{font-size:12px;color:var(--sub)}.result-entry mark{background:#e1e6fa;color:var(--blue-dark);padding:1px 3px}.search-count{font:10px var(--mono);color:var(--blue);margin:0 0 10px}.search-caption{font-size:12px;color:var(--sub);margin-top:12px}.other-work{display:grid;grid-template-columns:258px minmax(0,1fr);border-bottom:1px solid var(--line);padding:22px 0 25px}.other-work .label{padding-top:6px}.small-projects a{display:grid;grid-template-columns:180px 1fr 15px;gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:13px}.small-projects a:first-child{border-top:0;padding-top:5px}.small-projects a b{font-size:15px;letter-spacing:-.025em}.small-projects a span{color:var(--sub)}.small-projects a .out{color:var(--blue);text-align:right}.small-projects a:hover{color:var(--blue);text-decoration:none}.small-projects a:hover b{text-decoration:underline;text-underline-offset:3px}.experience{padding:52px 0 0}.experience-grid{display:grid;grid-template-columns:258px 1fr;gap:0}.experience-aside{padding:27px 24px 0 0}.experience-aside h2{font:italic 34px/1.1 var(--serif);letter-spacing:-.06em;color:var(--blue)}.experience-aside p{font-size:13px;color:var(--sub);margin-top:13px}.record-list{border-left:1px solid var(--line);padding:0 0 0 29px}.record{display:grid;grid-template-columns:132px 1fr;gap:19px;border-bottom:1px solid var(--line);padding:25px 0}.record .label{font-size:10px;padding-top:5px;color:var(--blue)}.record h3{font-size:24px;letter-spacing:-.045em;line-height:1.15;margin:0 0 9px}.record p{font-size:15px;color:var(--sub);line-height:1.65}.record p+p{margin-top:9px}.about{padding:53px 0 35px}.about-grid{display:grid;grid-template-columns:258px 1fr;padding:27px 0 36px;border-bottom:1px solid var(--ink)}.about-grid h2{font:italic 34px/1.1 var(--serif);color:var(--blue);letter-spacing:-.06em;padding-right:25px}.about-copy{max-width:760px;padding-left:29px;border-left:1px solid var(--line)}.about-copy p{font-size:16px;color:var(--sub);line-height:1.75}.about-copy p+p{margin-top:13px}.toolbox{margin-top:19px;padding-top:13px;border-top:1px dashed var(--line);font:12px/1.8 var(--mono)}.footer{display:flex;align-items:start;justify-content:space-between;gap:20px;padding:0 0 34px;font:11px/1.6 var(--mono);color:var(--sub)}.footer a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}.footer-links{display:flex;gap:17px;flex-wrap:wrap}.sr-only{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap}.noscript-note{margin:10px 0;font-size:12px;color:var(--sub)}
-@media(max-width:1050px){.wrap{width:calc(100% - 64px)}.intro{gap:38px;grid-template-columns:1fr 250px;padding:52px 0 40px}.index-grid,.other-work,.experience-grid,.about-grid{grid-template-columns:210px 1fr}.project-index{padding-right:15px}.project-tab{grid-template-columns:24px 1fr 10px;gap:6px}.project-tab b{font-size:18px}.project-panel{padding-left:21px}.exp-body{padding:16px}.model-exp{gap:14px}.model-right{padding-left:14px}.record-list,.about-copy{padding-left:21px}.small-projects a{grid-template-columns:135px 1fr 15px;gap:10px}.record{grid-template-columns:100px 1fr;gap:14px}.panel-head{gap:12px}}
-@media(max-width:750px){.wrap{width:calc(100% - 40px)}.intro{display:block;padding:39px 0 32px}.intro h1{font-size:clamp(59px,12vw,89px);margin:18px 0 17px}.intro .bio{font-size:16px;max-width:570px}.margin-note{margin-top:26px;display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:0;padding:11px 0 0}.margin-note .label,.margin-note p{display:none}.margin-note .loc{font-size:12px;margin:0}.margin-note .jump{margin:0;font-size:11px}.nav{gap:15px}.top-inner{min-height:55px}.signature{font-size:14px}.stamp{width:25px;height:25px;font-size:10px}.index-grid,.other-work,.experience-grid,.about-grid{display:block}.project-index{padding:13px 0;border-right:0;border-bottom:1px solid var(--line)}.project-index>.label,.index-note{display:none}.project-tabs{grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.project-tab,.project-tab:last-child{border:0;border-right:1px solid var(--line);display:block;padding:10px 9px 9px;min-width:0}.project-tab:last-child{border-right:0}.project-tab .num{display:block;font-size:10px;margin-bottom:4px}.project-tab b{font-size:15px;overflow-wrap:anywhere}.project-tab small,.project-tab .arrow{display:none}.project-tab[aria-selected="true"]{padding:10px 9px 9px;box-shadow:inset 0 -3px var(--blue)}.project-panel{padding:19px 0 22px}.panel-head h3{font-size:37px}.source-link{font-size:11px;padding:7px 8px}.panel-head .summary{font-size:14px}.other-work{padding:18px 0}.other-work>.label{display:block;margin-bottom:8px}.small-projects a{grid-template-columns:130px 1fr 12px;padding:11px 0}.experience,.about{padding-top:35px}.experience-aside{padding:20px 0 6px}.experience-aside h2,.about-grid h2{font-size:30px}.experience-aside p{margin-top:8px}.record-list{border-left:0;padding:0}.record{grid-template-columns:100px 1fr;padding:20px 0}.record h3{font-size:21px}.record p{font-size:14px}.about-grid{padding-top:20px}.about-copy{border:0;padding:13px 0 0}.about-copy p{font-size:15px}.footer{font-size:10px;flex-wrap:wrap}}
-@media(max-width:480px){.wrap{width:calc(100% - 32px)}.nav{gap:12px;font-size:11px}.nav a:nth-child(2){display:none}.signature{gap:6px}.intro h1{font-size:clamp(51px,13vw,69px)}.intro{padding:34px 0 26px}.intro .bio{font-size:15px}.section-head{padding:12px 0}.section-head h2{font-size:16px}.section-head .label{font-size:10px}.panel-head{display:block;position:relative}.panel-head h3{font-size:34px;margin-top:8px}.source-link{display:inline-block;margin-top:12px}.exp-top{padding:0 10px}.exp-top .label{font-size:9px}.exp-top .mono{font-size:9px}.exp-body{padding:13px}.model-exp,.audio-exp,.search-exp{grid-template-columns:1fr;gap:17px}.model-right,.search-output{border-left:0;border-top:1px solid var(--line);padding:15px 0 0}.model-right .schematic{max-height:148px;margin:auto}.model-savings{min-height:0}.metric strong{font-size:39px}.experiment-footer{display:block;padding:9px 10px}.experiment-footer a{display:inline-block;margin-top:4px}.model-bottom{gap:9px}.model-bottom .link{font-size:11px}.project-detail{grid-template-columns:1fr;gap:7px}.stack{text-align:left;max-width:none}.audio-controls{gap:8px}.audio-status{min-height:0}.reading-line{font-size:14px}.small-projects a{grid-template-columns:1fr 14px;gap:3px 10px}.small-projects a span:not(.out){grid-column:1;grid-row:2;font-size:12px}.small-projects a .out{grid-column:2;grid-row:1/span 2}.record{display:block}.record .label{margin-bottom:8px}.record h3{margin-bottom:7px}.about-grid{padding-bottom:24px}.footer-links{gap:13px}}
-.search-exp>div{min-width:0}.search-form{min-width:0}.search-form input{width:0}.exp-top .label{min-width:0}.exp-top .mono{flex-shrink:0}.section-head .label{text-align:right}
-@media(min-width:1100px){.intro{padding:57px 0 43px;grid-template-columns:minmax(0,1fr) 265px;gap:48px}.intro h1{font-size:clamp(72px,7.35vw,106px);letter-spacing:-.078em;margin:22px 0 20px;white-space:nowrap}.intro h1 em{display:inline;font-size:.86em;margin:0 0 0 .09em;letter-spacing:-.065em}.margin-note{padding-top:12px;padding-bottom:12px}.intro .bio{max-width:690px}}
-@media(max-width:360px){.exp-top{height:auto;min-height:39px;gap:5px;padding-top:7px;padding-bottom:7px}.exp-top .mono{max-width:90px;text-align:right}.nav{gap:9px}.signature{font-size:13px}.section-head .label{max-width:48%;font-size:9px}.search-form button{padding:0 8px}.model-bottom{flex-wrap:wrap}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 var(--sans);-webkit-font-smoothing:antialiased}h1,h2,h3,p{margin:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button,input{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}button,a,input{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--blue)}button{border-radius:0}button svg,a svg{vertical-align:middle}svg{display:block;max-width:100%}.wrap{width:min(1216px,calc(100% - 96px));margin:auto}.mono{font:11px/1.5 var(--mono);letter-spacing:.055em}.label{font:11px/1.5 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--sub)}.link{font-size:13px;font-weight:bold;color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.skip{position:absolute;left:-9999px;top:0;background:white;padding:12px;z-index:20}.skip:focus{left:12px}.top{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}.top-inner{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:20px}.signature{display:flex;align-items:center;gap:10px;font-weight:bold;letter-spacing:-.04em;font-size:16px}.stamp{display:grid;place-items:center;width:31px;height:31px;border:1px solid var(--ink);font:12px var(--mono);letter-spacing:-.08em;transform:rotate(-5deg);background:var(--paper)}.nav{display:flex;gap:26px;align-items:center;font-size:13px}.nav a{white-space:nowrap}.nav a:last-child{color:var(--blue);font-weight:bold}.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(235px,300px);gap:70px;align-items:end;padding:65px 0 52px}.intro h1{font-size:clamp(62px,9.2vw,123px);line-height:.88;letter-spacing:-.088em;font-weight:700;margin:22px 0 25px}.intro h1 em{font:italic 400 .84em/.95 var(--serif);letter-spacing:-.08em;color:var(--blue);display:block;margin-top:7px}.intro .bio{font-size:18px;max-width:670px;line-height:1.52;color:var(--sub)}.margin-note{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:17px 0 20px;position:relative}.margin-note:before{content:'';position:absolute;width:7px;height:7px;border:1px solid var(--blue);background:var(--paper);right:0;top:-4px}.margin-note .loc{font-size:14px;font-weight:bold;margin:8px 0}.margin-note p{font-size:13px;color:var(--sub);line-height:1.65}.margin-note .jump{display:inline-block;margin-top:16px;font:12px var(--mono);color:var(--blue);font-weight:bold}.section-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}.section-head h2{font:700 17px/1.2 var(--sans);letter-spacing:-.025em}.section-head .label{color:var(--blue)}.index-grid{display:grid;grid-template-columns:258px minmax(0,1fr);border-bottom:1px solid var(--ink)}.project-index{padding:18px 19px 22px 0;border-right:1px solid var(--line)}.project-index .label{margin:6px 0 12px}.project-tabs{display:grid;gap:0}.project-tab{border:0;border-top:1px solid var(--line);background:transparent;text-align:left;display:grid;grid-template-columns:34px 1fr 14px;gap:9px;padding:16px 8px 16px 0;width:100%;align-items:center;position:relative}.project-tab:last-child{border-bottom:1px solid var(--line)}.project-tab .num{font:12px var(--mono);color:var(--sub)}.project-tab .arrow{font-size:16px;color:var(--sub);text-align:right}.project-tab b{font-size:20px;letter-spacing:-.045em;display:block;line-height:1.2}.project-tab small{font-size:11px;color:var(--sub);display:block;margin-top:5px}.project-tab[aria-selected="true"]{color:var(--blue);background:#e9e9f3;padding-left:10px;box-shadow:inset 3px 0 var(--blue)}.project-tab[aria-selected="true"] .num,.project-tab[aria-selected="true"] .arrow{color:var(--blue)}.project-tab:hover:not([aria-selected="true"]){background:#eeece2}.index-note{font:13px/1.65 var(--serif);color:var(--sub);margin-top:19px;padding-right:12px}.project-panel{min-width:0;padding:25px 0 27px 29px}.project-panel[hidden]{display:none}.panel-head{display:flex;justify-content:space-between;align-items:start;gap:20px;margin-bottom:18px}.panel-head h3{font-size:clamp(32px,4.5vw,52px);letter-spacing:-.06em;line-height:1;margin:6px 0 10px}.panel-head .summary{font-size:15px;line-height:1.55;color:var(--sub);max-width:620px}.source-link{border:1px solid var(--ink);padding:9px 12px;font:12px var(--mono);font-weight:bold;white-space:nowrap;display:block;margin-top:3px}.source-link:hover{background:var(--ink);color:var(--paper);text-decoration:none}.experiment{background:var(--white);border:1px solid var(--ink);min-width:0}.exp-top{height:39px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:0 14px}.exp-top .label{color:var(--ink);font-weight:600}.exp-top .mono{color:var(--sub);font-size:10px}.exp-body{padding:20px;min-width:0}.experiment-footer{display:flex;justify-content:space-between;gap:14px;align-items:start;padding:9px 14px;border-top:1px solid var(--line);color:var(--sub);font:10px/1.55 var(--mono)}.experiment-footer a{text-decoration:underline;text-underline-offset:2px;white-space:nowrap}.model-exp{display:grid;grid-template-columns:1fr .92fr;gap:25px}.model-left{min-width:0}.model-right{min-width:0;border-left:1px solid var(--line);padding-left:22px}.exp-label{font:10px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--sub);margin:0 0 9px}.switch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--ink);margin:12px 0 15px}.switch button{border:0;border-right:1px solid var(--ink);background:transparent;font:12px var(--mono);font-weight:bold;padding:11px 3px;min-width:0}.switch button:last-child{border-right:0}.switch button[aria-pressed="true"]{background:var(--blue);color:white}.switch button:hover:not([aria-pressed="true"]){background:var(--pale)}.metric{display:flex;align-items:baseline;gap:9px;margin-top:7px}.metric strong{font-size:43px;line-height:1;font-weight:700;letter-spacing:-.07em;font-variant-numeric:tabular-nums}.metric small{font:11px var(--mono);color:var(--sub)}.bargraph{height:31px;margin-top:13px;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(20% - 1px),#d1d1c5 calc(20% - 1px),#d1d1c5 20%);border-bottom:1px solid var(--line);padding:3px 0 7px;position:relative}.bargraph i{display:block;height:100%;width:41.51%;background:var(--blue);transition:width .35s ease;min-width:2px}.axis{display:flex;justify-content:space-between;font:10px var(--mono);color:var(--sub);margin-top:5px}.model-savings{font-size:12px;color:var(--sub);margin-top:11px;min-height:34px}.schematic{width:100%;height:auto;min-height:130px;max-height:180px}.model-right .note{font-size:12px;color:var(--sub);margin-top:6px}.model-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:13px}.model-bottom .link{font-size:12px}.project-detail{display:grid;grid-template-columns:1fr;gap:20px;align-items:start;margin-top:17px;font-size:13px;color:var(--sub)}.project-detail p{max-width:660px}.audio-exp{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}.page-sheet{border:1px solid var(--line);padding:16px 15px 11px;background:#f5f1e5;min-width:0}.page-sheet .label{font-size:9px}.page-sheet h4{font:25px/1.2 var(--serif);font-weight:400;letter-spacing:-.03em;margin:8px 0 9px}.reading-line{display:block;width:100%;text-align:left;padding:7px 5px;background:none;border:0;font:14px/1.48 var(--serif);border-left:3px solid transparent}.reading-line[aria-pressed="true"]{background:#e2e7fc;border-left-color:var(--blue)}.audio-controls{display:flex;flex-direction:column;justify-content:space-between;gap:11px;min-width:0;padding:3px 0}.wave{height:53px;display:flex;gap:3px;align-items:center;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line);padding:3px 0}.wave i{width:3px;height:var(--h);background:#9f9f95;flex:1;max-width:4px;min-width:2px}.wave i.read{background:var(--blue)}.wave.playing i{animation:wave .78s alternate infinite;animation-delay:var(--d)}@keyframes wave{to{height:calc(var(--h) * .45)}}.audio-status{font-size:12px;color:var(--sub);min-height:38px}.audio-progress{display:flex;gap:3px;height:4px}.audio-progress span{height:4px;background:#d4d2c7;flex:1}.audio-progress span.active{background:var(--blue)}.search-exp{display:grid;grid-template-columns:1fr .82fr;gap:22px}.search-output{min-width:0;border-left:1px solid var(--line);padding-left:20px}.result-entry{border-top:1px solid var(--line);padding:9px 0}.result-entry:last-child{border-bottom:1px solid var(--line)}.result-entry .ar{font:22px/1.5 Arial,sans-serif;display:block}.result-entry .en{font-size:12px;color:var(--sub)}.result-entry mark{background:#e1e6fa;color:var(--blue-dark);padding:1px 3px}.search-count{font:10px var(--mono);color:var(--blue);margin:0 0 10px}.search-caption{font-size:12px;color:var(--sub);margin-top:12px}.other-work{display:grid;grid-template-columns:258px minmax(0,1fr);border-bottom:1px solid var(--line);padding:22px 0 25px}.other-work .label{padding-top:6px}.small-projects a{display:grid;grid-template-columns:180px 1fr 15px;gap:16px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:13px}.small-projects a:first-child{border-top:0;padding-top:5px}.small-projects a b{font-size:15px;letter-spacing:-.025em}.small-projects a span{color:var(--sub)}.small-projects a .out{color:var(--blue);text-align:right}.small-projects a:hover{color:var(--blue);text-decoration:none}.small-projects a:hover b{text-decoration:underline;text-underline-offset:3px}.experience{padding:52px 0 0}.experience-grid{display:grid;grid-template-columns:258px 1fr;gap:0}.experience-aside{padding:27px 24px 0 0}.experience-aside h2{font:italic 34px/1.1 var(--serif);letter-spacing:-.06em;color:var(--blue)}.experience-aside p{font-size:13px;color:var(--sub);margin-top:13px}.record-list{border-left:1px solid var(--line);padding:0 0 0 29px}.record{display:grid;grid-template-columns:132px 1fr;gap:19px;border-bottom:1px solid var(--line);padding:25px 0}.record .label{font-size:10px;padding-top:5px;color:var(--blue)}.record h3{font-size:24px;letter-spacing:-.045em;line-height:1.15;margin:0 0 9px}.record p{font-size:15px;color:var(--sub);line-height:1.65}.record p+p{margin-top:9px}.about{padding:53px 0 35px}.about-grid{display:grid;grid-template-columns:258px 1fr;padding:27px 0 36px;border-bottom:1px solid var(--ink)}.about-grid h2{font:italic 34px/1.1 var(--serif);color:var(--blue);letter-spacing:-.06em;padding-right:25px}.about-copy{max-width:760px;padding-left:29px;border-left:1px solid var(--line)}.about-copy p{font-size:16px;color:var(--sub);line-height:1.75}.about-copy p+p{margin-top:13px}.toolbox{margin-top:19px;padding-top:13px;border-top:1px dashed var(--line);font:12px/1.8 var(--mono)}.footer{display:flex;align-items:start;justify-content:space-between;gap:20px;padding:0 0 34px;font:11px/1.6 var(--mono);color:var(--sub)}.footer a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}.footer-links{display:flex;gap:17px;flex-wrap:wrap}.noscript-note{margin:10px 0;font-size:12px;color:var(--sub)}
+.focus-note p{margin-top:10px}.openpilot-project-links{border-top:1px solid var(--line);padding-top:15px;max-width:660px}.openpilot-project-links .small-projects a{grid-template-columns:minmax(125px,180px) 1fr 15px}
 
-/* Self-contained driving visualization */
-.drive-exp{border:1px solid var(--ink);background:var(--white);margin-bottom:14px;min-width:0}.drive-stage{position:relative;overflow:hidden;isolation:isolate;background:#8ea9bd;aspect-ratio:16/9}.drive-stage canvas{display:block;width:100%;height:100%}.drive-hud{position:absolute;inset:0;pointer-events:none;color:#fff;text-shadow:0 1px 5px #17222c;display:flex;flex-direction:column;justify-content:space-between;padding:13px 15px;font:10px/1.4 var(--mono);letter-spacing:.07em}.drive-hud-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.drive-badge{background:rgba(21,31,41,.72);border:1px solid #ffffff47;padding:6px 8px;display:inline-flex;align-items:center;gap:7px;backdrop-filter:blur(4px)}.drive-badge::before{content:'';background:#a8e3bc;width:6px;height:6px;border-radius:50%;box-shadow:0 0 9px #a8e3bc}.drive-hud-bottom{display:flex;align-items:end;justify-content:space-between;gap:8px}.drive-speed{font:600 30px/1 var(--sans);letter-spacing:-.05em;background:rgba(20,31,41,.68);padding:9px 12px 8px;border-left:2px solid #bce9bf;min-width:105px}.drive-speed small{font:10px var(--mono);letter-spacing:.04em}.drive-speed span{font-variant-numeric:tabular-nums}.drive-caption-hud{padding:6px 9px;text-align:right;background:rgba(20,31,41,.65);line-height:1.55}.drive-caption-hud strong{display:block;color:#bce9bf;font-weight:normal}.drive-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;border-top:1px solid var(--line)}.drive-control-group{display:flex;gap:6px;flex-wrap:wrap}.drive-controls button{border:1px solid var(--line);background:var(--paper);padding:7px 10px;font:11px var(--mono);white-space:nowrap}.drive-controls button:hover{border-color:var(--ink)}.drive-controls button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}.drive-controls .drive-play{border-color:var(--ink);font-weight:bold}.drive-status{font:10px var(--mono);color:var(--sub)}.drive-disclaimer{margin:0;border-top:1px solid var(--line);padding:10px 13px;font:11px/1.55 var(--mono);color:var(--sub)}.checkpoint-details{border:1px solid var(--line);margin-top:14px}.checkpoint-details summary{padding:11px 13px;cursor:pointer;font:12px var(--mono);font-weight:bold;color:var(--blue)}.checkpoint-details[open] summary{border-bottom:1px solid var(--line)}.checkpoint-details .experiment{border:0}.checkpoint-details .model-bottom{padding:0 14px 13px;flex-wrap:wrap}.checkpoint-details .exp-top{display:none}.checkpoint-details summary:hover{background:var(--pale)}
-@media(max-width:650px){.drive-stage{aspect-ratio:4/3}.drive-hud{padding:9px;font-size:8px}.drive-speed{font-size:23px;padding:7px 8px;min-width:80px}.drive-speed small{font-size:8px}.drive-caption-hud{padding:5px 6px}.drive-controls{padding:8px}.drive-controls button{font-size:10px;padding:7px 8px}.drive-status{display:none}.drive-disclaimer{font-size:10px;padding:9px}}
-
-/* Passive project previews: no form inputs, playback or speech permissions. */
+/* Passive project previews */
 .passive-showcase .reading-line{cursor:default;transition:background .45s,border-color .45s}.passive-showcase .reading-line:hover{background:transparent}.passive-showcase .reading-line.active,.passive-showcase .reading-line.active:hover{background:#e2e7fc;border-left-color:var(--blue)}
 .sim-player{display:flex;align-items:center;gap:10px;padding:12px 0 9px}.sim-player-icon{background:var(--blue);color:white;display:grid;place-items:center;width:36px;height:36px;flex:0 0 36px}.sim-player strong{font-size:13px}.sim-player .audio-status{min-height:0;font-size:11px}.sim-timestamp{font:10px var(--mono);margin-left:auto;color:var(--sub);white-space:nowrap}.sim-track{height:4px;background:#d4d2c7;margin:0 0 8px}.sim-track i{height:100%;display:block;background:var(--blue);width:4%;transition:width .5s linear}.sim-meta{display:flex;justify-content:space-between;gap:8px;font:10px var(--mono);color:var(--sub);flex-wrap:wrap}
 .sim-search-field{display:flex;gap:9px;align-items:center;min-height:46px;padding:10px 12px;border:1px solid var(--ink);background:white;margin-top:10px}.sim-search-field svg{flex-shrink:0;color:var(--sub)}.sim-search-field #sim-query{font-size:15px;flex:1}.sim-query-mode{font:10px var(--mono);color:var(--blue);border:1px solid var(--line);padding:4px 6px}.sim-pipeline{display:flex;align-items:center;gap:6px;margin-top:18px;font:10px var(--mono);color:var(--sub);flex-wrap:wrap}.sim-pipeline span{padding:4px 5px;border:1px solid var(--line)}.sim-pipeline i{height:1px;min-width:7px;flex:1;background:var(--blue);position:relative;overflow:hidden}.sim-pipeline i:after{content:'';position:absolute;height:1px;width:35%;background:var(--paper);animation:sim-flow 1.8s linear infinite}@keyframes sim-flow{from{left:-35%}to{left:100%}}.passive-showcase .result-entry{animation:sim-appear .35s ease both}@keyframes sim-appear{from{opacity:.45;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:480px){.sim-timestamp{font-size:9px}.sim-player{gap:7px}.sim-meta{font-size:9px}.sim-pipeline{gap:4px;font-size:9px}} 
 
+/* MLX-VLA: Vision-Language-Action Visualizer */
+.vla-exp{border:1px solid var(--ink);background:var(--white);margin-bottom:14px;min-width:0}
+.vla-prompt-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--paper);flex-wrap:wrap}
+.vla-prompt-label{font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--sub)}
+.vla-scenarios{display:flex;gap:6px;flex-wrap:wrap}
+.vla-scenarios button{border:1px solid var(--line);background:var(--white);padding:5px 9px;font:11px var(--mono);color:var(--ink)}
+.vla-scenarios button:hover{border-color:var(--ink)}
+.vla-scenarios button[aria-pressed="true"]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.vla-stage{position:relative;overflow:hidden;isolation:isolate;background:#161d24;aspect-ratio:16/9}
+.vla-stage canvas{display:block;width:100%;height:100%}
+.vla-hud{position:absolute;inset:0;pointer-events:none;color:#eef4f6;display:flex;flex-direction:column;justify-content:space-between;padding:12px 14px;font:10px/1.4 var(--mono);letter-spacing:.06em}
+.vla-hud-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.vla-pill{background:rgba(16,23,30,.78);border:1px solid rgba(255,255,255,.22);padding:5px 8px;display:inline-flex;align-items:center;gap:7px;backdrop-filter:blur(4px)}
+.vla-pill i{width:6px;height:6px;border-radius:50%;background:#6ef0a8;box-shadow:0 0 8px #6ef0a8}
+.vla-prompt-overlay{background:rgba(16,23,30,.82);border-left:2px solid #6b8cff;padding:6px 10px;max-width:65%;font:11px/1.4 var(--mono);color:#eef3ff;backdrop-filter:blur(4px)}
+.vla-prompt-overlay span{color:#9ab2ff;font-size:9px;display:block;text-transform:uppercase;letter-spacing:.09em;margin-bottom:2px}
+.vla-hud-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.vla-telemetry{background:rgba(16,23,30,.78);border-left:2px solid #6ef0a8;padding:7px 10px;backdrop-filter:blur(4px);font-variant-numeric:tabular-nums}
+.vla-telemetry strong{font:700 24px/1 var(--sans);letter-spacing:-.04em;color:#fff}
+.vla-telemetry small{font:10px var(--mono);color:#b7cbd4;margin-left:2px}
+.vla-reasoning{background:rgba(16,23,30,.78);padding:6px 10px;text-align:right;border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(4px)}
+.vla-reasoning strong{display:block;color:#6ef0a8;font-weight:600}
+.vla-reasoning span{color:#cbd6dc;font-size:10px}
+.vla-pipeline-strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);background:var(--paper);font:10px/1.45 var(--mono)}
+.vla-pipe-cell{padding:8px 12px;border-right:1px solid var(--line)}
+.vla-pipe-cell:last-child{border-right:0}
+.vla-pipe-cell span{display:block;color:var(--sub);text-transform:uppercase;letter-spacing:.08em;font-size:9px;margin-bottom:2px}
+.vla-pipe-cell b{color:var(--ink);font-weight:600}
+.vla-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;border-top:1px solid var(--line);background:var(--white)}
+.vla-control-group{display:flex;gap:6px;flex-wrap:wrap}
+.vla-controls button{border:1px solid var(--line);background:var(--paper);padding:6px 10px;font:11px var(--mono);white-space:nowrap}
+.vla-controls button:hover{border-color:var(--ink)}
+.vla-controls button[aria-pressed="true"]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.vla-controls .vla-play{border-color:var(--ink);font-weight:bold}
+.checkpoint-details{border:1px solid var(--line);margin-top:14px}.checkpoint-details summary{padding:11px 13px;cursor:pointer;font:12px var(--mono);font-weight:bold;color:var(--blue)}.checkpoint-details[open] summary{border-bottom:1px solid var(--line)}.checkpoint-details .experiment{border:0}.checkpoint-details .model-bottom{padding:0 14px 13px;flex-wrap:wrap}.checkpoint-details .exp-top{display:none}.checkpoint-details summary:hover{background:var(--pale)}
 
-.project-detail{grid-template-columns:1fr}.ai-practice{border-top:1px solid var(--line);margin-top:24px;padding-top:19px}.ai-practice h3{font-size:23px;letter-spacing:-.04em;margin:0 0 10px}.ai-practice p+p{margin-top:12px}
-.focus-note p{margin-top:10px}.openpilot-project-links{border-top:1px solid var(--line);padding-top:15px;max-width:660px}.openpilot-project-links .small-projects a{grid-template-columns:minmax(125px,180px) 1fr 15px}
-@media(max-width:750px){.margin-note.focus-note{display:block;padding:12px 0 0;margin-top:22px}.focus-note .label,.focus-note p{display:block}.focus-note p{margin-top:5px}.ai-practice h3{font-size:21px}}
-@media(max-width:480px){.project-tabs{grid-template-columns:repeat(2,1fr)}.project-tab:nth-child(2){border-right:0}.project-tab:nth-child(-n+2){border-bottom:1px solid var(--line)}.openpilot-project-links .small-projects a{grid-template-columns:1fr 14px}}
+/* openpilot: Device-style on-road Canvas UI */
+.op-visual{margin-bottom:17px}
+.op-stage{position:relative;isolation:isolate;overflow:hidden;background:#12171a;aspect-ratio:16/9}
+.op-stage canvas{display:block;width:100%;height:100%}
+.op-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 14px;border-top:1px solid var(--line);font:10px/1.5 var(--mono);color:var(--sub);flex-wrap:wrap;background:var(--white)}
+.op-legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.op-bar span{display:inline-flex;align-items:center;gap:6px}
+.op-dot{width:7px;height:7px;background:#3be87a;border-radius:50%}
+.op-bar .op-dot.lane{background:#4f8cff}
+.op-bar .op-dot.car{background:#f0a830}
+.op-bar .op-dot.stop{background:#e8483b}
+.op-actions{display:flex;gap:6px}
+.op-btn{border:1px solid var(--line);background:var(--paper);padding:5px 9px;font:10px var(--mono)}
+.op-btn:hover{border-color:var(--ink)}
+.op-btn[aria-pressed="true"]{background:var(--blue);color:#fff;border-color:var(--blue)}
 
-/* openpilot: a device-style driver assistance visualization */
-.op-visual{margin-bottom:17px}.op-stage{position:relative;isolation:isolate;overflow:hidden;background:#18201e;aspect-ratio:16/9;color:#eef4f0}.op-stage>svg{position:absolute;inset:0;width:100%;height:100%;max-width:none}.op-dash{stroke-dasharray:28 34;animation:op-road-flow 1.8s linear infinite}.op-radar{animation:op-track 3s ease-in-out infinite;transform-origin:center;transform-box:fill-box}.op-stage:after{content:'';pointer-events:none;position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,#08110e44 100%);z-index:1}.op-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:18px 21px;pointer-events:none}.op-topline,.op-bottomline{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.op-topline{align-items:start}.op-speed{display:flex;flex-direction:column;align-items:flex-start;min-width:80px;text-shadow:0 2px 8px #101b16}.op-speed strong{font:600 clamp(32px,5.2vw,58px)/.95 var(--sans);letter-spacing:-.07em}.op-speed span{font:10px/1.6 var(--mono);letter-spacing:.08em;color:#e4e9e7}.op-limit{border:2px solid #e9eeeb;color:#f0f5f0;background:#202827dd;border-radius:5px;width:49px;padding:4px 3px 5px;display:flex;flex-direction:column;align-items:center;line-height:1}.op-limit small{font:8px/1.4 var(--sans);letter-spacing:.05em;font-weight:700}.op-limit b{font:700 22px/1.1 var(--sans)}.op-status{display:flex;align-items:center;gap:8px;background:#17211ddd;border:1px solid #b4e4c348;padding:7px 10px;font:10px/1.5 var(--mono);color:#eaf6ec}.op-status i{width:7px;height:7px;border-radius:50%;background:#8fe6aa;box-shadow:0 0 9px #9ef0bb}.op-bottomline{align-items:end}.op-bottomline .op-status{background:#15201ee8}.op-mini{font:10px/1.5 var(--mono);color:#d7e5df;background:#192620e0;padding:7px 9px;border:1px solid #d6e6de22;text-align:right}.op-mini b{font-weight:600;color:#a8e9be}.op-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-top:1px solid var(--line);font:10px/1.5 var(--mono);color:var(--sub);flex-wrap:wrap}.op-bar span{display:inline-flex;align-items:center;gap:6px}.op-dot{width:7px;height:7px;background:#55936c;border-radius:50%}.op-bar .op-dot.lane{background:#7384b7}.op-bar .op-dot.car{background:#ceaa65}.op-pause{border:1px solid var(--line);background:var(--paper);padding:5px 8px;font:10px var(--mono)}.op-pause:hover{border-color:var(--ink)}.op-stage[data-paused=true] .op-dash,.op-stage[data-paused=true] .op-radar{animation-play-state:paused}#panel-openpilot[hidden] .op-dash,#panel-openpilot[hidden] .op-radar{animation-play-state:paused}@keyframes op-road-flow{to{stroke-dashoffset:-62}}@keyframes op-track{0%,100%{opacity:.55}50%{opacity:1}}@media(max-width:650px){.op-stage{aspect-ratio:4/3}.op-overlay{padding:12px}.op-status,.op-mini{font-size:9px;padding:5px 6px}.op-speed strong{font-size:38px}.op-limit{width:40px}.op-limit b{font-size:19px}.op-limit small{font-size:7px}.op-bar{padding:8px 10px;font-size:9px}}@media(prefers-reduced-motion:reduce){.op-dash,.op-radar{animation:none!important}}
+@media(max-width:1050px){.wrap{width:calc(100% - 64px)}.intro{gap:38px;grid-template-columns:1fr 250px;padding:52px 0 40px}.index-grid,.other-work,.experience-grid,.about-grid{grid-template-columns:210px 1fr}.project-index{padding-right:15px}.project-tab{grid-template-columns:24px 1fr 10px;gap:6px}.project-tab b{font-size:18px}.project-panel{padding-left:21px}.exp-body{padding:16px}.model-exp{gap:14px}.model-right{padding-left:14px}.record-list,.about-copy{padding-left:21px}.small-projects a{grid-template-columns:135px 1fr 15px;gap:10px}.record{grid-template-columns:100px 1fr;gap:14px}.panel-head{gap:12px}}
+@media(max-width:750px){.wrap{width:calc(100% - 40px)}.intro{display:block;padding:39px 0 32px}.intro h1{font-size:clamp(59px,12vw,89px);margin:18px 0 17px}.intro .bio{font-size:16px;max-width:570px}.margin-note.focus-note{display:block;padding:12px 0 0;margin-top:22px}.focus-note .label,.focus-note p{display:block}.focus-note p{margin-top:5px}.nav{gap:15px}.top-inner{min-height:55px}.signature{font-size:14px}.stamp{width:25px;height:25px;font-size:10px}.index-grid,.other-work,.experience-grid,.about-grid{display:block}.project-index{padding:13px 0;border-right:0;border-bottom:1px solid var(--line)}.project-index>.label,.index-note{display:none}.project-tabs{grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.project-tab,.project-tab:last-child{border:0;border-right:1px solid var(--line);display:block;padding:10px 9px 9px;min-width:0}.project-tab:last-child{border-right:0}.project-tab .num{display:block;font-size:10px;margin-bottom:4px}.project-tab b{font-size:15px;overflow-wrap:anywhere}.project-tab small,.project-tab .arrow{display:none}.project-tab[aria-selected="true"]{padding:10px 9px 9px;box-shadow:inset 0 -3px var(--blue)}.project-panel{padding:19px 0 22px}.panel-head h3{font-size:37px}.source-link{font-size:11px;padding:7px 8px}.panel-head .summary{font-size:14px}.other-work{padding:18px 0}.other-work>.label{display:block;margin-bottom:8px}.small-projects a{grid-template-columns:130px 1fr 12px;padding:11px 0}.experience,.about{padding-top:35px}.experience-aside{padding:20px 0 6px}.experience-aside h2,.about-grid h2{font-size:30px}.experience-aside p{margin-top:8px}.record-list{border-left:0;padding:0}.record{grid-template-columns:100px 1fr;padding:20px 0}.record h3{font-size:21px}.record p{font-size:14px}.about-grid{padding-top:20px}.about-copy{border:0;padding:13px 0 0}.about-copy p{font-size:15px}.footer{font-size:10px;flex-wrap:wrap}}
+@media(max-width:650px){.vla-stage,.op-stage{aspect-ratio:4/3}.vla-hud{padding:9px;font-size:9px}.vla-prompt-overlay{max-width:100%;font-size:10px}.vla-pipeline-strip{grid-template-columns:1fr}.vla-pipe-cell{border-right:0;border-bottom:1px solid var(--line)}.vla-pipe-cell:last-child{border-bottom:0}.vla-telemetry strong{font-size:20px}.op-bar{padding:8px 10px;font-size:9px}}
+@media(max-width:480px){.wrap{width:calc(100% - 32px)}.nav{gap:12px;font-size:11px}.nav a:nth-child(2){display:none}.signature{gap:6px}.intro h1{font-size:clamp(51px,13vw,69px)}.intro{padding:34px 0 26px}.intro .bio{font-size:15px}.section-head{padding:12px 0}.section-head h2{font-size:16px}.section-head .label{font-size:10px}.panel-head{display:block;position:relative}.panel-head h3{font-size:34px;margin-top:8px}.source-link{display:inline-block;margin-top:12px}.exp-top{padding:0 10px}.exp-top .label{font-size:9px}.exp-top .mono{font-size:9px}.exp-body{padding:13px}.model-exp,.audio-exp,.search-exp{grid-template-columns:1fr;gap:17px}.model-right,.search-output{border-left:0;border-top:1px solid var(--line);padding:15px 0 0}.model-right .schematic{max-height:148px;margin:auto}.model-savings{min-height:0}.metric strong{font-size:39px}.experiment-footer{display:block;padding:9px 10px}.experiment-footer a{display:inline-block;margin-top:4px}.model-bottom{gap:9px}.model-bottom .link{font-size:11px}.project-tabs{grid-template-columns:repeat(2,1fr)}.project-tab:nth-child(2){border-right:0}.project-tab:nth-child(-n+2){border-bottom:1px solid var(--line)}.openpilot-project-links .small-projects a,.small-projects a{grid-template-columns:1fr 14px;gap:3px 10px}.small-projects a span:not(.out){grid-column:1;grid-row:2;font-size:12px}.small-projects a .out{grid-column:2;grid-row:1/span 2}.record{display:block}.record .label{margin-bottom:8px}.record h3{margin-bottom:7px}.about-grid{padding-bottom:24px}.footer-links{gap:13px}.sim-timestamp{font-size:9px}.sim-player{gap:7px}.sim-meta{font-size:9px}.sim-pipeline{gap:4px;font-size:9px}}
+@media(min-width:1100px){.intro{padding:57px 0 43px;grid-template-columns:minmax(0,1fr) 265px;gap:48px}.intro h1{font-size:clamp(72px,7.35vw,106px);letter-spacing:-.078em;margin:22px 0 20px;white-space:nowrap}.intro h1 em{display:inline;font-size:.86em;margin:0 0 0 .09em;letter-spacing:-.065em}.margin-note{padding-top:12px;padding-bottom:12px}.intro .bio{max-width:690px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -42,185 +81,604 @@
 <header class="top"><div class="wrap top-inner"><a class="signature" href="#top"><span class="stamp" aria-hidden="true">SM</span>Safwan Majeed</a><nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="https://github.com/SMJD11">GitHub &#8599;</a></nav></div></header>
 <main id="main" class="wrap">
 <section class="intro" id="top" aria-labelledby="name-title"><div><p class="label">Software &amp; AI engineer</p><h1 id="name-title">Safwan<em>Majeed.</em></h1><p class="bio">I build software, work on local AI models, and turn technical ideas into tools people can use. This is a small collection of what I've been working on.</p></div><aside class="margin-note focus-note"><span class="label">Areas of focus</span><p>Model engineering, speech AI, information retrieval, and software for real workflows.</p></aside></section>
-<section id="work" aria-labelledby="work-title"><div class="section-head"><h2 id="work-title">The workbench</h2><span class="label">01–04 &nbsp; / &nbsp; Selected work</span></div><div class="index-grid"><aside class="project-index"><p class="label">Choose a project</p><div class="project-tabs" role="tablist" aria-label="Selected projects" aria-orientation="vertical"><button class="project-tab" id="tab-mlx" role="tab" aria-selected="true" aria-controls="panel-mlx" data-project="mlx"><span class="num">01.</span><span><b>MLX-VLA</b><small>Models / inference</small></span><span class="arrow" aria-hidden="true">&#8594;</span></button><button class="project-tab" id="tab-openpilot" role="tab" aria-selected="false" aria-controls="panel-openpilot" data-project="openpilot"><span class="num">02.</span><span><b>openpilot</b><small>Driver assistance</small></span><span class="arrow" aria-hidden="true">&#8594;</span></button><button class="project-tab" id="tab-audio" role="tab" aria-selected="false" aria-controls="panel-audio" data-project="audio"><span class="num">03.</span><span><b>Audiorizer</b><small>Speech / reading</small></span><span class="arrow" aria-hidden="true">&#8594;</span></button><button class="project-tab" id="tab-search" role="tab" aria-selected="false" aria-controls="panel-search" data-project="search"><span class="num">04.</span><span><b>NoorSearch</b><small>Language / retrieval</small></span><span class="arrow" aria-hidden="true">&#8594;</span></button></div><noscript><p class="noscript-note">Interactive controls require JavaScript. The project descriptions and links are still available.</p></noscript></aside>
+
+<section id="work" aria-labelledby="work-title">
+<div class="section-head"><h2 id="work-title">The workbench</h2><span class="label">01–04 &nbsp; / &nbsp; Selected work</span></div>
+<div class="index-grid">
+<aside class="project-index">
+  <p class="label">Choose a project</p>
+  <div class="project-tabs" role="tablist" aria-label="Selected projects" aria-orientation="vertical">
+    <button class="project-tab" id="tab-mlx" role="tab" aria-selected="true" aria-controls="panel-mlx" data-project="mlx"><span class="num">01.</span><span><b>MLX-VLA</b><small>Models / inference</small></span><span class="arrow" aria-hidden="true">&#8594;</span></button>
+    <button class="project-tab" id="tab-openpilot" role="tab" aria-selected="false" aria-controls="panel-openpilot" data-project="openpilot"><span class="num">02.</span><span><b>openpilot</b><small>Driver assistance</small></span><span class="arrow" aria-hidden="true">&#8594;</span></button>
+    <button class="project-tab" id="tab-audio" role="tab" aria-selected="false" aria-controls="panel-audio" data-project="audio"><span class="num">03.</span><span><b>Audiorizer</b><small>Speech / reading</small></span><span class="arrow" aria-hidden="true">&#8594;</span></button>
+    <button class="project-tab" id="tab-search" role="tab" aria-selected="false" aria-controls="panel-search" data-project="search"><span class="num">04.</span><span><b>NoorSearch</b><small>Language / retrieval</small></span><span class="arrow" aria-hidden="true">&#8594;</span></button>
+  </div>
+  <noscript><p class="noscript-note">Interactive controls require JavaScript. The project descriptions and links are still available.</p></noscript>
+</aside>
+
 <div class="panels">
-<article class="project-panel" id="panel-mlx" role="tabpanel" aria-labelledby="tab-mlx"><header class="panel-head"><div><span class="label">01 / Open-source extension</span><h3>MLX-VLA</h3><p class="summary">I extended MLX-VLM for vision-language-action models and ported NVIDIA Alpamayo 1.5 (10B) and Alpamayo 2 Edge (2B) to Apple Silicon.</p></div><a class="source-link" href="https://github.com/SMJD11/mlx-vla">Source code &#8599;</a></header>
-<div class="drive-exp"><div class="exp-top"><span class="label">Driving scene</span><span class="mono">Interactive</span></div><div class="drive-stage" id="drive-stage"><canvas id="drive-canvas" role="img" aria-label="Illustrative perspective view of a car moving along a curved highway with a trajectory overlay and surrounding traffic.">An animated, illustrative road scene.</canvas><div class="drive-hud" aria-hidden="true"><div class="drive-hud-top"><span class="drive-badge">SIMULATION</span><span class="drive-badge" id="drive-view-label">CHASE VIEW</span></div><div class="drive-hud-bottom"><div class="drive-speed"><span id="drive-speed">42</span> <small>mph</small></div><div class="drive-caption-hud"><strong id="drive-state">Lane following</strong><span id="drive-gap">Lead car</span></div></div></div></div><div class="drive-controls"><div class="drive-control-group"><button class="drive-play" id="drive-play" aria-label="Pause driving animation">Pause</button><button id="drive-reset">Restart</button></div><div class="drive-control-group"><button id="drive-camera" aria-pressed="false" aria-label="Switch to windshield view">Windshield</button><button id="drive-path" aria-pressed="true">Trajectory</button></div></div></div><details class="checkpoint-details"><summary>Explore the published model checkpoints</summary><div class="experiment"><div class="exp-top"><span class="label">Experiment 01 / Model size</span><span class="mono">Alpamayo 2 Edge</span></div><div class="exp-body model-exp"><div class="model-left"><p class="exp-label">Choose checkpoint precision</p><div class="switch" role="group" aria-label="Checkpoint precision"><button data-precision="bf16" aria-pressed="false">BF16</button><button data-precision="q8" aria-pressed="false">Q8</button><button data-precision="q6" aria-pressed="false">Q6</button><button data-precision="q4" aria-pressed="true">Q4</button></div><p class="exp-label">Published checkpoint size</p><div class="metric" aria-live="polite"><strong id="model-size">2.20</strong><small>GB</small></div><div class="bargraph" aria-hidden="true"><i id="size-bar"></i></div><div class="axis" aria-hidden="true"><span>0 GB</span><span>5.30 GB</span></div><p class="model-savings" id="model-savings">Q4: approximately 58% smaller than the BF16 checkpoint.</p></div><div class="model-right"><p class="exp-label">How the pieces fit</p><svg class="schematic" viewBox="0 0 290 164" role="img" aria-label="Architecture sketch: image and language inputs feed the MLX model, then the action expert."><defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8" fill="#2447d4"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#d3d8ef" stroke-width="1"/></pattern></defs><g font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#23251e"><rect x="3" y="13" width="71" height="32" fill="#f5f2e9" stroke="#23251e"/><rect x="3" y="71" width="71" height="32" fill="#f5f2e9" stroke="#23251e"/><text x="38.5" y="33">Vision</text><text x="38.5" y="91">Language</text><g fill="none" stroke="#2447d4" stroke-width="1.5" marker-end="url(#arrow)"><path d="M74 29H85V51H100"/><path d="M74 87H85V63H100"/><path d="M185 57H203"/><path d="M246 80V119H183"/></g><rect x="102" y="21" width="82" height="72" fill="url(#hatch)" stroke="#2447d4" stroke-width="1.5"/><text x="143" y="52" fill="#2447d4" font-size="21" font-weight="bold">MLX</text><text x="143" y="70" font-size="9">Local inference</text><rect x="205" y="34" width="81" height="46" fill="#f5f2e9" stroke="#23251e"/><text x="245.5" y="53">Action</text><text x="245.5" y="67">expert</text><rect x="90" y="105" width="94" height="30" fill="#e8e9f8" stroke="#2447d4"/><text x="137" y="124" fill="#2447d4">Trajectory</text><path d="M102 151h82" stroke="#8f9186" stroke-dasharray="3 3"/><text x="143" y="163" fill="#55574e" font-size="9">Apple Silicon</text></g></svg><p class="note">A research implementation with a native MLX inference path, quantized checkpoints and an action expert.</p></div></div><div class="experiment-footer"><a href="https://github.com/SMJD11/mlx-vla#alpamayo-mlx-checkpoints-hugging-face">Source data &#8599;</a></div></div><div class="model-bottom"><a id="model-hf" class="link" href="https://huggingface.co/Safman/Alpamayo2-Edge-MLX-q4">View Q4 checkpoint on Hugging Face &#8599;</a><a class="link" href="https://huggingface.co/Safman/Alpamayo-1.5-Mac-MLX-4bit">10B port &#8599;</a></div></details><div class="project-detail"><p>Built on <a class="link" href="https://github.com/Neywa-Labs/mlx-vlm">upstream MLX-VLM</a>. My work focuses on VLA support, model conversion, and inference on Apple Silicon.</p></div></article>
-<article class="project-panel" id="panel-openpilot" role="tabpanel" aria-labelledby="tab-openpilot"><header class="panel-head"><div><span class="label">02 / Open-source development</span><h3>openpilot</h3><p class="summary">I maintain my own fork of openpilot, working on driver-assistance software and computer vision model integration.</p></div><a class="source-link" href="https://github.com/SMJD11/FrogPilot/tree/NTS-Oct31">My fork &#8599;</a></header><div class="experiment op-visual" aria-label="openpilot driver assistance visualization"><div class="exp-top"><span class="label">Driver-assistance view</span><span class="mono">Simulation</span></div><div class="op-stage" id="op-stage"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stylized driver-assistance display showing a road, detected lead vehicle, lane boundaries and a highlighted driving path."><defs>
-<linearGradient id="op-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#537574"/><stop offset="1" stop-color="#c4c7ad"/></linearGradient>
-<linearGradient id="op-land" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#687c65"/><stop offset="1" stop-color="#263d32"/></linearGradient>
-<linearGradient id="op-road" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5c6660"/><stop offset="1" stop-color="#242e2e"/></linearGradient>
-<linearGradient id="op-path" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#85e3a2" stop-opacity=".06"/><stop offset=".42" stop-color="#69dfa0" stop-opacity=".28"/><stop offset="1" stop-color="#5bee9e" stop-opacity=".66"/></linearGradient>
-<linearGradient id="op-car" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d2d9d5"/><stop offset="1" stop-color="#647a76"/></linearGradient>
-<linearGradient id="op-glass" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#a8c0bb"/><stop offset="1" stop-color="#354846"/></linearGradient>
-<pattern id="op-grain" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M1 1h1M8 5h1M4 9h1" stroke="#dbe0ce" stroke-opacity=".075"/></pattern>
-<filter id="op-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs><rect width="800" height="450" fill="url(#op-sky)"/><circle cx="575" cy="82" r="26" fill="#f1e7c0" opacity=".65"/><path d="M0 165L90 113 173 143 251 109 322 158 410 121 471 145 559 111 632 147 730 105 800 132V215H0Z" fill="#768981" opacity=".88"/><path d="M0 177L63 149 126 170 193 138 272 179 341 161 412 178 505 150 595 172 682 144 800 162V450H0Z" fill="url(#op-land)"/>
-<path d="M0 190L134 179 248 187 310 175M800 198L663 180 588 186 498 173" fill="none" stroke="#bac6ac" stroke-opacity=".32" stroke-width="2"/>
-<path d="M0 450L335 172Q398 157 470 166L800 450Z" fill="#87948a"/><path d="M33 450L343 174Q399 164 462 170L767 450Z" fill="url(#op-road)"/>
-<path d="M43 450L345 175M756 450L459 172" stroke="#d7d8c3" stroke-width="3" opacity=".82" fill="none"/>
-<path d="M205 450Q352 248 373 173M596 450Q457 250 435 173" stroke="#d9ded6" stroke-width="4" fill="none" stroke-dasharray="17 24" opacity=".7"/>
-<path class="op-dash" d="M208 450Q350 251 374 175M594 450Q456 250 435 175" stroke="#f5f4e8" stroke-width="2" fill="none" opacity=".9"/>
-<path d="M263 450Q349 290 389 216L419 216Q449 289 537 450Z" fill="url(#op-path)"/>
-<path d="M263 450Q349 290 389 216M537 450Q449 289 419 216" stroke="#91efad" stroke-width="2" fill="none" opacity=".9" filter="url(#op-glow)"/>
-<path d="M400 448Q400 334 405 224" stroke="#c6f5d5" stroke-width="2" stroke-dasharray="7 12" opacity=".85" fill="none"/>
-<g opacity=".78" fill="none" stroke="#adc3f5" stroke-width="1.5"><path d="M203 446Q350 251 372 179"/><path d="M599 446Q456 250 437 179"/></g>
-<!-- lead car -->
-<g transform="translate(405 240)"><ellipse cx="0" cy="20" rx="41" ry="10" fill="#111d1c" opacity=".35"/><path d="M-32 10L-28-8-19-24H19L28-8 32 10 26 22H-26Z" fill="url(#op-car)" stroke="#d5e1d9" stroke-width="1"/><path d="M-23-8L-16-20H16L23-8Z" fill="url(#op-glass)"/><rect x="-26" y="4" width="52" height="15" rx="4" fill="#6b7b77"/><path d="M-25 7h13M12 7h13" stroke="#ff8572" stroke-width="4" stroke-linecap="round"/><rect x="-8" y="12" width="16" height="5" rx="1" fill="#cdd8d1"/><path d="M-25 19v5M25 19v5" stroke="#151f1f" stroke-width="6"/></g>
-<g class="op-radar" stroke="#d7eab6" stroke-width="2" fill="none" opacity=".85"><path d="M363 224v-15h17M430 209h17v15M363 250v15h17M447 250v15h-17"/><circle cx="405" cy="271" r="2.5" fill="#d7eab6"/></g>
-<!-- passing vehicle, left lane -->
-<g transform="translate(281 286) scale(.82)"><ellipse cx="0" cy="24" rx="43" ry="12" fill="#172020" opacity=".4"/><path d="M-36 12L-29-10-21-27H21L29-10 36 12 29 25H-29Z" fill="#567381" stroke="#9eacac" stroke-width="1"/><path d="M-24-9L-17-23H17L24-9Z" fill="#314b54"/><path d="M-28 9h15M13 9h15" stroke="#e48572" stroke-width="4" stroke-linecap="round"/><rect x="-8" y="14" width="16" height="5" fill="#bbc9c6"/></g>
-<path d="M83 330v-37m-7 6h14M717 315v-38m-7 6h14M189 242v-23M615 235v-23" stroke="#d9dcc6" stroke-width="3" fill="none" opacity=".55"/>
-<rect width="800" height="450" fill="url(#op-grain)"/><path d="M0 450H800" stroke="#0a1513" stroke-width="7"/>
-</svg><div class="op-overlay" aria-hidden="true"><div class="op-topline"><div class="op-speed"><strong>45</strong><span>MPH</span></div><div class="op-limit"><small>SPEED</small><small>LIMIT</small><b>50</b></div></div><div class="op-bottomline"><span class="op-status"><i></i> Driver assistance</span><span class="op-mini">Lead vehicle<br><b>36 m</b></span></div></div></div><div class="op-bar"><span><i class="op-dot"></i> Driving path</span><span><i class="op-dot lane"></i> Lane boundaries</span><span><i class="op-dot car"></i> Lead tracking</span><button class="op-pause" id="op-pause" type="button" aria-pressed="false">Pause</button></div></div><div class="openpilot-project-links"><div class="small-projects"><a href="https://github.com/SMJD11/FrogPilot-Resources"><b>Model resources</b><span>Computer vision models for stop-sign detection.</span><span class="out">&#8599;</span></a><a href="https://github.com/commaai/openpilot"><b>Upstream openpilot</b><span>The open-source driver-assistance project.</span><span class="out">&#8599;</span></a></div></div></article>
-<article class="project-panel" id="panel-audio" role="tabpanel" aria-labelledby="tab-audio"><header class="panel-head"><div><span class="label">03 / Independent application</span><h3>Audiorizer</h3><p class="summary">An offline audiobook studio for PDFs and EPUBs, built for Apple Silicon.</p></div><a class="source-link" href="https://github.com/SMJD11/Audiorizer-Overview">Project notes &#8599;</a></header><div class="experiment passive-showcase" aria-label="Animated Audiorizer reading simulation"><div class="exp-top"><span class="label">Reading &amp; narration</span><span class="mono">Simulation</span></div><div class="exp-body audio-exp"><div class="page-sheet"><p class="label">Chapter 01</p><h4>A quiet morning.</h4><div class="sim-paragraphs"><p class="reading-line active">The light moved slowly across the room, tracing the edge of an open book.</p><p class="reading-line">Outside, the city was beginning to wake. Inside, there was still time for another page.</p><p class="reading-line">Some mornings, the best thing to do is simply listen.</p></div></div><div class="audio-controls"><div><p class="exp-label">Synchronized narration</p><div class="wave playing" id="wave" aria-hidden="true"></div><div class="audio-progress" id="audio-progress" aria-hidden="true"><span class="active"></span><span></span><span></span></div></div><div class="sim-player"><div class="sim-player-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 16h3l3-7v14l4-18v22l5-22v22l4-18v14l3-7h4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><strong>Chapter 01</strong><p class="audio-status" id="audio-status">Paragraph 1 / 3</p></div><span class="sim-timestamp" id="audio-time">00:04 / 00:27</span></div><div class="sim-track" aria-hidden="true"><i id="audio-fill"></i></div><div class="sim-meta"><span>Local narration</span><span>Apple Silicon / MLX</span></div></div></div></div></article>
-<article class="project-panel" id="panel-search" role="tabpanel" aria-labelledby="tab-search"><header class="panel-head"><div><span class="label">04 / Independent application</span><h3>NoorSearch</h3><p class="summary">An English–Arabic search engine and digital library for classical texts and personal books, using multilingual embeddings, vector retrieval, and AI-assisted document digitization.</p></div><a class="source-link" href="https://github.com/SMJD11/NoorSearch-Overview">Project notes &#8599;</a></header><div class="experiment passive-showcase" aria-label="Animated NoorSearch bilingual retrieval simulation"><div class="exp-top"><span class="label">Cross-language retrieval</span><span class="mono">Simulation</span></div><div class="exp-body search-exp"><div><p class="exp-label">Search across languages</p><div class="sim-search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5" stroke-linecap="round"/></svg><span id="sim-query">patience</span><span class="sim-query-mode" id="sim-language">EN</span></div><div class="sim-pipeline" aria-hidden="true"><span>Query</span><i></i><span>Embeddings</span><i></i><span>Retrieval</span></div><p class="search-caption">Match concepts across English and Arabic, rather than relying on exact keywords.</p></div><div class="search-output"><p class="search-count">Related concepts</p><div id="search-results"><div class="result-entry"><span class="ar" dir="rtl" lang="ar">صبر</span><div class="en"><mark>Patience</mark> · steadfastness · endurance</div></div><div class="result-entry"><span class="ar" dir="rtl" lang="ar">ثبات</span><div class="en"><mark>Steadfastness</mark> · perseverance</div></div></div></div></div></div></article>
-</div></div>
-<div class="other-work"><span class="label">Also on the shelf</span><div class="small-projects"><a href="https://github.com/SMJD11/remotedesk"><b>RemoteDesk</b><span>Native iPhone and Mac remote desktop app, in development.</span><span class="out">&#8599;</span></a><a href="https://github.com/SMJD11/RClone"><b>RClone</b><span>Cross-platform cloud storage and media app, in development.</span><span class="out">&#8599;</span></a></div></div></section>
-<section id="experience" class="experience" aria-labelledby="experience-title"><div class="section-head"><span class="label">Experience / Field notes</span></div><div class="experience-grid"><aside class="experience-aside"><h2 id="experience-title">In practice.</h2><p>Professional engineering, independent projects and time spent helping organizations close to home.</p></aside><div class="record-list"><article class="record"><p class="label">Professional<br>Engineering</p><div><h3>Software &amp; AI engineer</h3><p>I work at a Fortune 50 company, building software and helping colleagues make effective use of AI. My work spans application development, AI-assisted workflows and automation.</p></div></article><article class="record"><p class="label">Independent<br>Travel business</p><div><h3>Making vendor payments easier to track</h3><p>A local travel agency needed a better way to manage vendor payments. I helped improve its tracking workflow through AI-assisted software development, and helped the team incorporate AI into everyday operations to improve efficiency.</p></div></article><article class="record"><p class="label">Pro bono<br>Local nonprofit</p><div><h3>Building tools for a community organization</h3><p>I volunteer my engineering skills to help a local nonprofit with internal AI tooling, websites and applications for staff, at no cost.</p></div></article><article class="record"><p class="label">Tools &amp;<br>platforms</p><div><h3>OpenAI tools &amp; administration</h3><p>I have hands-on experience with ChatGPT Business, from workspace setup, Admin Console settings and billing to helping people find useful ways to incorporate AI into their day-to-day work.</p><p>My OpenAI toolkit spans Codex for software development, ChatGPT Work for multistep tasks, and Dots for ongoing assistance. I work with Projects, custom GPTs, Skills, Plugins and Scheduled Tasks to organize context, connect tools and make recurring work more repeatable. I also use Deep Research, Data Analysis, Voice and image generation where they fit the task.</p></div></article></div></div></section>
-<section id="about" class="about" aria-labelledby="about-title"><div class="section-head"><h2 id="about-title">About</h2><span class="label">A little more</span></div><div class="about-grid"><h2>Curiosity, mostly.</h2><div class="about-copy"><p>I like working across the stack, from converting model weights and working on inference to building interfaces that don't require users to understand the complexity underneath.</p><p>Outside of my professional work, I spend time exploring open-source AI, developing independent applications, and helping local organizations with software and automation.</p><div class="toolbox"><span class="label">Things I work with</span><br>Python, TypeScript, React, Next.js, FastAPI, MLX, speech models, multilingual embeddings, OpenAI APIs, and workflow automation.</div></div></div></section>
+<!-- 01: MLX-VLA -->
+<article class="project-panel" id="panel-mlx" role="tabpanel" aria-labelledby="tab-mlx">
+  <header class="panel-head">
+    <div><span class="label">01 / Open-source extension</span><h3>MLX-VLA</h3><p class="summary">I extended MLX-VLM for vision-language-action models and ported NVIDIA Alpamayo 1.5 (10B) and Alpamayo 2 Edge (2B) to Apple Silicon.</p></div>
+    <a class="source-link" href="https://github.com/SMJD11/mlx-vla">Source code &#8599;</a>
+  </header>
+
+  <div class="vla-exp">
+    <div class="exp-top"><span class="label">VLA trajectory inference</span><span class="mono">Alpamayo 2 Edge · Apple Silicon</span></div>
+    <div class="vla-prompt-bar">
+      <span class="vla-prompt-label">Language prompt</span>
+      <div class="vla-scenarios" role="group" aria-label="VLA driving prompt">
+        <button data-vla-mode="follow" aria-pressed="true">Follow lead</button>
+        <button data-vla-mode="curve" aria-pressed="false">Adapt to curve</button>
+        <button data-vla-mode="merge" aria-pressed="false">Change lane left</button>
+      </div>
+    </div>
+    <div class="vla-stage" id="vla-stage">
+      <canvas id="vla-canvas" role="img" aria-label="Interactive vision-language-action trajectory visualization showing candidate paths, optimal predicted waypoints, and vehicle control telemetry."></canvas>
+      <div class="vla-hud" aria-hidden="true">
+        <div class="vla-hud-top">
+          <div class="vla-prompt-overlay"><span>Prompt &rarr; Action Expert</span><div id="vla-prompt-text">"Maintain safe headway behind lead vehicle."</div></div>
+          <span class="vla-pill"><i></i><span id="vla-view-label">CHASE</span></span>
+        </div>
+        <div class="vla-hud-bottom">
+          <div class="vla-telemetry"><strong id="vla-speed">42</strong><small>mph</small></div>
+          <div class="vla-reasoning"><strong id="vla-state">Trajectory locked · 6.4s</strong><span id="vla-action-tokens">steer +0.02 rad · accel +0.1 m/s²</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="vla-pipeline-strip" aria-hidden="true">
+      <div class="vla-pipe-cell"><span>Vision encoder</span><b>Front cam · 10 Hz</b></div>
+      <div class="vla-pipe-cell"><span>MLX backbone</span><b id="vla-pipe-model">Alpamayo-2B (Q4)</b></div>
+      <div class="vla-pipe-cell"><span>Action output</span><b id="vla-pipe-out">64 waypoints · Δt 0.1s</b></div>
+    </div>
+    <div class="vla-controls">
+      <div class="vla-control-group">
+        <button class="vla-play" id="vla-play" aria-label="Pause VLA simulation">Pause</button>
+        <button id="vla-camera" aria-pressed="false">Windshield</button>
+        <button id="vla-candidates" aria-pressed="true">Candidate paths</button>
+      </div>
+      <span class="mono" style="color:var(--sub);font-size:10px">Illustrative VLA simulation</span>
+    </div>
+  </div>
+
+  <details class="checkpoint-details">
+    <summary>Explore the published model checkpoints</summary>
+    <div class="experiment">
+      <div class="exp-top"><span class="label">Experiment 01 / Model size</span><span class="mono">Alpamayo 2 Edge</span></div>
+      <div class="exp-body model-exp">
+        <div class="model-left">
+          <p class="exp-label">Choose checkpoint precision</p>
+          <div class="switch" role="group" aria-label="Checkpoint precision">
+            <button data-precision="bf16" aria-pressed="false">BF16</button>
+            <button data-precision="q8" aria-pressed="false">Q8</button>
+            <button data-precision="q6" aria-pressed="false">Q6</button>
+            <button data-precision="q4" aria-pressed="true">Q4</button>
+          </div>
+          <p class="exp-label">Published checkpoint size</p>
+          <div class="metric" aria-live="polite"><strong id="model-size">2.20</strong><small>GB</small></div>
+          <div class="bargraph" aria-hidden="true"><i id="size-bar"></i></div>
+          <div class="axis" aria-hidden="true"><span>0 GB</span><span>5.30 GB</span></div>
+          <p class="model-savings" id="model-savings">Q4: approximately 58% smaller than the BF16 checkpoint.</p>
+        </div>
+        <div class="model-right">
+          <p class="exp-label">How the pieces fit</p>
+          <svg class="schematic" viewBox="0 0 290 164" role="img" aria-label="Architecture sketch: image and language inputs feed the MLX model, then the action expert."><defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8" fill="#2447d4"/></marker><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#d3d8ef" stroke-width="1"/></pattern></defs><g font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#23251e"><rect x="3" y="13" width="71" height="32" fill="#f5f2e9" stroke="#23251e"/><rect x="3" y="71" width="71" height="32" fill="#f5f2e9" stroke="#23251e"/><text x="38.5" y="33">Vision</text><text x="38.5" y="91">Language</text><g fill="none" stroke="#2447d4" stroke-width="1.5" marker-end="url(#arrow)"><path d="M74 29H85V51H100"/><path d="M74 87H85V63H100"/><path d="M185 57H203"/><path d="M246 80V119H183"/></g><rect x="102" y="21" width="82" height="72" fill="url(#hatch)" stroke="#2447d4" stroke-width="1.5"/><text x="143" y="52" fill="#2447d4" font-size="21" font-weight="bold">MLX</text><text x="143" y="70" font-size="9">Local inference</text><rect x="205" y="34" width="81" height="46" fill="#f5f2e9" stroke="#23251e"/><text x="245.5" y="53">Action</text><text x="245.5" y="67">expert</text><rect x="90" y="105" width="94" height="30" fill="#e8e9f8" stroke="#2447d4"/><text x="137" y="124" fill="#2447d4">Trajectory</text><path d="M102 151h82" stroke="#8f9186" stroke-dasharray="3 3"/><text x="143" y="163" fill="#55574e" font-size="9">Apple Silicon</text></g></svg>
+          <p class="note">A research implementation with a native MLX inference path, quantized checkpoints and an action expert.</p>
+        </div>
+      </div>
+      <div class="experiment-footer"><a href="https://github.com/SMJD11/mlx-vla#alpamayo-mlx-checkpoints-hugging-face">Source data &#8599;</a></div>
+    </div>
+    <div class="model-bottom"><a id="model-hf" class="link" href="https://huggingface.co/Safman/Alpamayo2-Edge-MLX-q4">View Q4 checkpoint on Hugging Face &#8599;</a><a class="link" href="https://huggingface.co/Safman/Alpamayo-1.5-Mac-MLX-4bit">10B port &#8599;</a></div>
+  </details>
+  <div class="project-detail"><p>Built on <a class="link" href="https://github.com/Neywa-Labs/mlx-vlm">upstream MLX-VLM</a>. My work focuses on VLA support, model conversion, and inference on Apple Silicon.</p></div>
+</article>
+
+<!-- 02: openpilot -->
+<article class="project-panel" id="panel-openpilot" role="tabpanel" aria-labelledby="tab-openpilot">
+  <header class="panel-head">
+    <div><span class="label">02 / Open-source development</span><h3>openpilot</h3><p class="summary">I maintain my own fork of openpilot, working on driver-assistance software and computer vision model integration.</p></div>
+    <a class="source-link" href="https://github.com/SMJD11/FrogPilot/tree/NTS-Oct31">My fork &#8599;</a>
+  </header>
+
+  <div class="experiment op-visual" aria-label="openpilot driver assistance visualization">
+    <div class="exp-top"><span class="label">On-road UI &amp; vision model</span><span class="mono">FrogPilot fork · Simulation</span></div>
+    <div class="op-stage" id="op-stage">
+      <canvas id="op-canvas" role="img" aria-label="Animated openpilot on-road display showing curved lane tracking, green driving path ribbon, lead vehicle chevron, and stop-sign computer vision detection."></canvas>
+    </div>
+    <div class="op-bar">
+      <div class="op-legend">
+        <span><i class="op-dot"></i> Driving path</span>
+        <span><i class="op-dot lane"></i> Lane lines</span>
+        <span><i class="op-dot car"></i> Lead chevron</span>
+        <span><i class="op-dot stop"></i> Stop-sign CV</span>
+      </div>
+      <div class="op-actions">
+        <button class="op-btn" id="op-trigger-stop" type="button">Trigger stop sign</button>
+        <button class="op-btn" id="op-pause" type="button" aria-pressed="false">Pause</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="openpilot-project-links">
+    <div class="small-projects">
+      <a href="https://github.com/SMJD11/FrogPilot-Resources"><b>Model resources</b><span>Computer vision models for stop-sign detection.</span><span class="out">&#8599;</span></a>
+      <a href="https://github.com/commaai/openpilot"><b>Upstream openpilot</b><span>The open-source driver-assistance project.</span><span class="out">&#8599;</span></a>
+    </div>
+  </div>
+</article>
+
+<!-- 03: Audiorizer -->
+<article class="project-panel" id="panel-audio" role="tabpanel" aria-labelledby="tab-audio">
+  <header class="panel-head"><div><span class="label">03 / Independent application</span><h3>Audiorizer</h3><p class="summary">An offline audiobook studio for PDFs and EPUBs, built for Apple Silicon.</p></div><a class="source-link" href="https://github.com/SMJD11/Audiorizer-Overview">Project notes &#8599;</a></header>
+  <div class="experiment passive-showcase" aria-label="Animated Audiorizer reading simulation">
+    <div class="exp-top"><span class="label">Reading &amp; narration</span><span class="mono">Simulation</span></div>
+    <div class="exp-body audio-exp">
+      <div class="page-sheet"><p class="label">Chapter 01</p><h4>A quiet morning.</h4><div class="sim-paragraphs"><p class="reading-line active">The light moved slowly across the room, tracing the edge of an open book.</p><p class="reading-line">Outside, the city was beginning to wake. Inside, there was still time for another page.</p><p class="reading-line">Some mornings, the best thing to do is simply listen.</p></div></div>
+      <div class="audio-controls">
+        <div><p class="exp-label">Synchronized narration</p><div class="wave playing" id="wave" aria-hidden="true"></div><div class="audio-progress" id="audio-progress" aria-hidden="true"><span class="active"></span><span></span><span></span></div></div>
+        <div class="sim-player"><div class="sim-player-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 16h3l3-7v14l4-18v22l5-22v22l4-18v14l3-7h4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><strong>Chapter 01</strong><p class="audio-status" id="audio-status">Paragraph 1 / 3</p></div><span class="sim-timestamp" id="audio-time">00:04 / 00:27</span></div>
+        <div class="sim-track" aria-hidden="true"><i id="audio-fill"></i></div>
+        <div class="sim-meta"><span>Local narration</span><span>Apple Silicon / MLX</span></div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- 04: NoorSearch -->
+<article class="project-panel" id="panel-search" role="tabpanel" aria-labelledby="tab-search">
+  <header class="panel-head"><div><span class="label">04 / Independent application</span><h3>NoorSearch</h3><p class="summary">An English–Arabic search engine and digital library for classical texts and personal books, using multilingual embeddings, vector retrieval, and AI-assisted document digitization.</p></div><a class="source-link" href="https://github.com/SMJD11/NoorSearch-Overview">Project notes &#8599;</a></header>
+  <div class="experiment passive-showcase" aria-label="Animated NoorSearch bilingual retrieval simulation">
+    <div class="exp-top"><span class="label">Cross-language retrieval</span><span class="mono">Simulation</span></div>
+    <div class="exp-body search-exp">
+      <div>
+        <p class="exp-label">Search across languages</p>
+        <div class="sim-search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5" stroke-linecap="round"/></svg><span id="sim-query">patience</span><span class="sim-query-mode" id="sim-language">EN</span></div>
+        <div class="sim-pipeline" aria-hidden="true"><span>Query</span><i></i><span>Embeddings</span><i></i><span>Retrieval</span></div>
+        <p class="search-caption">Match concepts across English and Arabic, rather than relying on exact keywords.</p>
+      </div>
+      <div class="search-output">
+        <p class="search-count">Related concepts</p>
+        <div id="search-results"><div class="result-entry"><span class="ar" dir="rtl" lang="ar">صبر</span><div class="en"><mark>Patience</mark> · steadfastness · endurance</div></div><div class="result-entry"><span class="ar" dir="rtl" lang="ar">ثبات</span><div class="en"><mark>Steadfastness</mark> · perseverance</div></div></div>
+      </div>
+    </div>
+  </div>
+</article>
+</div>
+</div>
+
+<div class="other-work">
+  <span class="label">Also on the shelf</span>
+  <div class="small-projects">
+    <a href="https://github.com/SMJD11/remotedesk"><b>RemoteDesk</b><span>Native iPhone and Mac remote desktop app, in development.</span><span class="out">&#8599;</span></a>
+  </div>
+</div>
+</section>
+
+<section id="experience" class="experience" aria-labelledby="experience-title">
+  <div class="section-head"><span class="label">Experience / Field notes</span></div>
+  <div class="experience-grid">
+    <aside class="experience-aside"><h2 id="experience-title">In practice.</h2><p>Professional engineering, independent projects and time spent helping organizations close to home.</p></aside>
+    <div class="record-list">
+      <article class="record"><p class="label">Professional<br>Engineering</p><div><h3>Software &amp; AI engineer</h3><p>I work at a Fortune 50 company, building software and helping colleagues make effective use of AI. My work spans application development, AI-assisted workflows and automation.</p></div></article>
+      <article class="record"><p class="label">Independent<br>Travel business</p><div><h3>Making vendor payments easier to track</h3><p>A local travel agency needed a better way to manage vendor payments. I helped improve its tracking workflow through AI-assisted software development, and helped the team incorporate AI into everyday operations to improve efficiency.</p></div></article>
+      <article class="record"><p class="label">Pro bono<br>Local nonprofit</p><div><h3>Building tools for a community organization</h3><p>I volunteer my engineering skills to help a local nonprofit with internal AI tooling, websites and applications for staff, at no cost.</p></div></article>
+      <article class="record"><p class="label">Tools &amp;<br>platforms</p><div><h3>OpenAI tools &amp; administration</h3><p>I have hands-on experience with ChatGPT Business, from workspace setup, Admin Console settings and billing to helping people find useful ways to incorporate AI into their day-to-day work.</p><p>My OpenAI toolkit spans Codex for software development, ChatGPT Work for multistep tasks, and Dots for ongoing assistance. I work with Projects, custom GPTs, Skills, Plugins and Scheduled Tasks to organize context, connect tools and make recurring work more repeatable. I also use Deep Research, Data Analysis, Voice and image generation where they fit the task.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about" aria-labelledby="about-title">
+  <div class="section-head"><h2 id="about-title">About</h2><span class="label">A little more</span></div>
+  <div class="about-grid">
+    <h2>Curiosity, mostly.</h2>
+    <div class="about-copy">
+      <p>I like working across the stack, from converting model weights and working on inference to building interfaces that don't require users to understand the complexity underneath.</p>
+      <p>Outside of my professional work, I spend time exploring open-source AI, developing independent applications, and helping local organizations with software and automation.</p>
+      <div class="toolbox"><span class="label">Things I work with</span><br>Python, TypeScript, React, Next.js, FastAPI, MLX, speech models, multilingual embeddings, OpenAI APIs, and workflow automation.</div>
+    </div>
+  </div>
+</section>
+
 <footer class="footer"><div>Safwan Majeed</div><div class="footer-links"><a href="https://github.com/SMJD11">GitHub &#8599;</a><a href="https://huggingface.co/Safman">Hugging Face &#8599;</a><a href="#top">Back to top &#8593;</a></div></footer>
 </main>
+
+<!-- Core tabs, checkpoints, Audiorizer & NoorSearch -->
 <script>
 (()=>{
 const tabs=[...document.querySelectorAll('.project-tab')],panels=[...document.querySelectorAll('.project-panel')],allowed=['mlx','openpilot','audio','search'];
-function selectProject(project,focus=false,update=true){if(!allowed.includes(project))return;tabs.forEach(tab=>{const selected=tab.dataset.project===project;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;if(selected&&focus)tab.focus()});panels.forEach(panel=>{panel.hidden=panel.id!=='panel-'+project});if(update)try{const url=new URL(location.href);url.searchParams.set('project',project);history.replaceState(null,'',url)}catch{}}
-tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>selectProject(tab.dataset.project));tab.addEventListener('keydown',e=>{const dirs={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1};let next;if(e.key in dirs)next=(i+dirs[e.key]+tabs.length)%tabs.length;else if(e.key==='Home')next=0;else if(e.key==='End')next=tabs.length-1;else return;e.preventDefault();selectProject(tabs[next].dataset.project,true)})});
+function selectProject(project,focus=false,update=true){
+  if(!allowed.includes(project))return;
+  tabs.forEach(tab=>{const selected=tab.dataset.project===project;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;if(selected&&focus)tab.focus()});
+  panels.forEach(panel=>{panel.hidden=panel.id!=='panel-'+project});
+  if(update)try{const url=new URL(location.href);url.searchParams.set('project',project);history.replaceState(null,'',url)}catch{}
+}
+tabs.forEach((tab,i)=>{
+  tab.addEventListener('click',()=>selectProject(tab.dataset.project));
+  tab.addEventListener('keydown',e=>{
+    const dirs={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1};let next;
+    if(e.key in dirs)next=(i+dirs[e.key]+tabs.length)%tabs.length;
+    else if(e.key==='Home')next=0;
+    else if(e.key==='End')next=tabs.length-1;
+    else return;
+    e.preventDefault();selectProject(tabs[next].dataset.project,true);
+  });
+});
+
 const variants={bf16:{size:5.30,label:'BF16'},q8:{size:3.28,label:'Q8'},q6:{size:2.74,label:'Q6'},q4:{size:2.20,label:'Q4'}};
-document.querySelectorAll('[data-precision]').forEach(btn=>btn.addEventListener('click',()=>{const key=btn.dataset.precision,v=variants[key];document.querySelectorAll('[data-precision]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));document.querySelector('#model-size').textContent=v.size.toFixed(2);document.querySelector('#size-bar').style.width=(100*v.size/5.3)+'%';document.querySelector('#model-savings').textContent=key==='bf16'?'BF16: the full-precision reference checkpoint.':`${v.label}: approximately ${Math.round(100*(1-v.size/5.3))}% smaller than the BF16 checkpoint.`;const a=document.querySelector('#model-hf');a.href='https://huggingface.co/Safman/Alpamayo2-Edge-MLX-'+key;a.textContent='View '+v.label+' checkpoint on Hugging Face \u2197'}));
+document.querySelectorAll('[data-precision]').forEach(btn=>btn.addEventListener('click',()=>{
+  const key=btn.dataset.precision,v=variants[key];
+  document.querySelectorAll('[data-precision]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+  document.querySelector('#model-size').textContent=v.size.toFixed(2);
+  document.querySelector('#size-bar').style.width=(100*v.size/5.3)+'%';
+  document.querySelector('#model-savings').textContent=key==='bf16'?'BF16: the full-precision reference checkpoint.':`${v.label}: approximately ${Math.round(100*(1-v.size/5.3))}% smaller than the BF16 checkpoint.`;
+  const a=document.querySelector('#model-hf');a.href='https://huggingface.co/Safman/Alpamayo2-Edge-MLX-'+key;a.textContent='View '+v.label+' checkpoint on Hugging Face \u2197';
+  const pipe=document.querySelector('#vla-pipe-model');if(pipe)pipe.textContent=`Alpamayo-2B (${v.label})`;
+}));
+
 const audioLines=[...document.querySelectorAll('#panel-audio .reading-line')],wave=document.querySelector('#wave'),progress=[...document.querySelectorAll('#audio-progress span')];
 for(let i=0;i<40;i++){const bar=document.createElement('i');const h=8+Math.round(40*Math.abs(Math.sin(i*.67)*Math.cos(i*.21+.2)));bar.style.setProperty('--h',h+'px');bar.style.setProperty('--d',(-i*.048)+'s');wave.append(bar)}
 const samples=[{q:'patience',lang:'EN',entries:[['صبر','Patience','steadfastness · endurance'],['ثبات','Steadfastness','perseverance']]},{q:'رحمة',lang:'AR',entries:[['رحمة','Mercy','compassion · kindness'],['رأفة','Compassion','tenderness']]},{q:'knowledge',lang:'EN',entries:[['علم','Knowledge','learning · understanding'],['حكمة','Wisdom','insight · judgment']]}];
 const motion=window.matchMedia('(prefers-reduced-motion: reduce)');let audioStep=0,searchStep=0;
 function renderAudio(){audioLines.forEach((line,i)=>line.classList.toggle('active',i===Math.floor(audioStep/9)));progress.forEach((p,i)=>p.classList.toggle('active',i<=Math.floor(audioStep/9)));[...wave.children].forEach((bar,i)=>bar.classList.toggle('read',i<Math.round(40*(audioStep+1)/27)));document.querySelector('#audio-status').textContent=`Paragraph ${Math.floor(audioStep/9)+1} / 3`;document.querySelector('#audio-time').textContent=`00:${String(audioStep).padStart(2,'0')} / 00:27`;document.querySelector('#audio-fill').style.width=(100*(audioStep+1)/27)+'%';}
 function renderSearch(){const sample=samples[searchStep];document.querySelector('#sim-query').textContent=sample.q;document.querySelector('#sim-query').dir=sample.lang==='AR'?'rtl':'ltr';document.querySelector('#sim-language').textContent=sample.lang;const results=document.querySelector('#search-results');results.replaceChildren();sample.entries.forEach(([ar,en,terms])=>{const entry=document.createElement('div');entry.className='result-entry';const arabic=document.createElement('span');arabic.className='ar';arabic.dir='rtl';arabic.lang='ar';arabic.textContent=ar;const english=document.createElement('div');english.className='en';const mark=document.createElement('mark');mark.textContent=en;english.append(mark,document.createTextNode(' · '+terms));entry.append(arabic,english);results.append(entry)});}
-renderAudio();renderSearch();let searchElapsed=0;setInterval(()=>{if(document.hidden||motion.matches)return;if(!document.querySelector('#panel-audio').hidden){audioStep=(audioStep+1)%27;renderAudio()}if(!document.querySelector('#panel-search').hidden){if(++searchElapsed>=4){searchElapsed=0;searchStep=(searchStep+1)%samples.length;renderSearch()}}},1000);
+renderAudio();renderSearch();let searchElapsed=0;
+setInterval(()=>{if(document.hidden||motion.matches)return;if(!document.querySelector('#panel-audio').hidden){audioStep=(audioStep+1)%27;renderAudio()}if(!document.querySelector('#panel-search').hidden){if(++searchElapsed>=4){searchElapsed=0;searchStep=(searchStep+1)%samples.length;renderSearch()}}},1000);
 const initial=new URL(location.href).searchParams.get('project');selectProject(allowed.includes(initial)?initial:'mlx',false,false);
 })();
 </script>
 
+<!-- 01: MLX-VLA Interactive Trajectory Simulation -->
 <script>
 (()=>{
- const canvas=document.getElementById('drive-canvas'),stage=document.getElementById('drive-stage'),ctx=canvas.getContext('2d');
- if(!ctx)return;
- const play=document.getElementById('drive-play'),reset=document.getElementById('drive-reset'),camera=document.getElementById('drive-camera'),pathBtn=document.getElementById('drive-path'),speedEl=document.getElementById('drive-speed'),stateEl=document.getElementById('drive-state'),gapEl=document.getElementById('drive-gap'),viewLabel=document.getElementById('drive-view-label');
- const reduce=matchMedia('(prefers-reduced-motion: reduce)');
- let W=900,H=500,ratio=1,t=0,last=0,raf=0,paused=reduce.matches,windshield=false,showPath=true,inView=true;
- const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
- const frac=n=>n-Math.floor(n);
- const rnd=n=>frac(Math.sin(n*128.71+73.7)*43758.5453123);
- const center=z=>26*Math.sin(z/104)+13*Math.sin(z/52+0.65);
- const slope=z=>26/104*Math.cos(z/104)+13/52*Math.cos(z/52+.65);
- let ego,camZ,camX,heading,eye,horizon,focal,velocity,gap;
- function poly(points,fill,stroke,width=1){if(points.some(p=>!p||!Number.isFinite(p[0])||!Number.isFinite(p[1])))return;ctx.beginPath();ctx.moveTo(points[0][0],points[0][1]);for(let i=1;i<points.length;i++)ctx.lineTo(points[i][0],points[i][1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.stroke()}}
- function line(points,col,w){ctx.beginPath();ctx.moveTo(...points[0]);for(let i=1;i<points.length;i++)ctx.lineTo(...points[i]);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke()}
- function ellipse(x,y,rx,ry,color){if(rx<=0||ry<=0)return;ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=color;ctx.fill()}
- function mix(a,b,k){return 'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*k)).join(',')+')'}
- function project(x,z,y=0){const d=Math.max(.15,z-camZ);return [W/2+focal*(x-camX-heading*d)/d,horizon+focal*(eye-y)/d]}
- const ground=(offset,z,y=0)=>project(center(z)+offset,z,y);
- function strip(a,b,l,r,fill,y=0){poly([ground(l,a,y),ground(r,a,y),ground(r,b,y),ground(l,b,y)],fill)}
- function sky(){
-   let g=ctx.createLinearGradient(0,0,0,H*.65);g.addColorStop(0,'#6b95b7');g.addColorStop(.48,'#abc6d7');g.addColorStop(.85,'#e5d8b9');g.addColorStop(1,'#d5cab2');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
-   const sx=W*.77,sy=H*.17;const sun=ctx.createRadialGradient(sx,sy,0,sx,sy,H*.37);sun.addColorStop(0,'rgba(255,247,211,.76)');sun.addColorStop(.14,'rgba(255,240,190,.3)');sun.addColorStop(1,'rgba(255,231,190,0)');ctx.fillStyle=sun;ctx.fillRect(0,0,W,H*.63);
-   // Soft atmospheric clouds, built from cached translucent vapor textures.
-   for(let j=0;j<8;j++){const cx=W*(rnd(j+71)*1.25-.12)-heading*W*.12,cy=H*(.05+.2*rnd(j+84)),cw=W*(.09+.17*rnd(j+41));ctx.globalAlpha=.45+.24*rnd(j+6);ctx.drawImage(clouds[j%clouds.length],cx-cw/2,cy-cw*.16,cw,cw*.32);ctx.globalAlpha=1;}
-   // Three atmospheric layers of low hills.
-   const layers=[['#a6aaa1',.071,.004],['#8c9884',.048,.013],['#76866a',.027,.019]];
-   layers.forEach(([col,amp,shift],j)=>{let points=[[0,horizon+H*.09]];for(let i=0;i<=100;i++){let x=i/100*W;let yy=horizon-H*(.014+amp*(.52+.3*Math.sin(i*.12+j*1.3+heading*2)+.22*Math.sin(i*.24+j*2.9)+shift));points.push([x,yy])}points.push([W,horizon+H*.09]);poly(points,col)});
-   const earth=ctx.createLinearGradient(0,horizon-H*.015,0,H);earth.addColorStop(0,'#8e9776');earth.addColorStop(.36,'#879569');earth.addColorStop(1,'#647c48');ctx.fillStyle=earth;ctx.fillRect(0,horizon+1,W,H-horizon);
- }
- function road(){
-   const near=camZ+Math.max(1.5,focal*eye/(H-horizon+90)),far=camZ+340,step=2.8;
-   let z0=Math.floor(near/step)*step; if(z0<=camZ+.7)z0=camZ+.7;
-   for(let b=far;b>z0;){let a=Math.max(z0,b-step);const dist=(a+b)/2-camZ,fog=clamp((dist-75)/320,0,.75),seg=Math.floor(a/step),shade=rnd(seg+30);
-     strip(a,b,-5.5,5.5,mix([112,119,104],[148,153,134],fog));
-     strip(a,b,-4.35,4.35,mix([72+shade*1.8,74+shade*1.8,74+shade*1.8],[153,157,151],fog));
-     strip(a,b,-4.04,4.04,mix([59+shade*1.3,61+shade*1.3,63+shade*1.3],[146,153,147],fog));
-     // Fine asphalt repair seams and understated edge wear.
-     if(seg%19===0)strip(a,Math.min(b,a+.055),-4.0,4.0,mix([63,65,66],[151,157,152],fog));
-     strip(a,b,-3.78,-3.68,mix([222,221,200],[173,180,163],fog));
-     strip(a,b,3.68,3.78,mix([222,221,200],[173,180,163],fog));
-     // Continuous road stripes in world-space, clipped at each segment.
-     const period=11,dash=3.7;
-     for(let k=Math.floor(a/period);k<=Math.floor(b/period);k++){let lo=Math.max(a,k*period),hi=Math.min(b,k*period+dash);if(hi>lo)strip(lo,hi,-.056,.056,mix([235,235,224],[175,183,173],fog))}
-     // Rough grass tufts beyond the shoulder, fixed to the landscape.
-     for(const side of [-1,1]){for(let k=0;k<6;k++){const off=side*(5.4+rnd(seg*4+k+side)*20.7),q=a+rnd(seg*7+k+side)*Math.max(0,b-a),p=ground(off,q);let sc=focal/(q-camZ);if(p[1]<H&&sc>2)ellipse(p[0],p[1],Math.min(17,sc*(.055+rnd(seg+k)*.12)),Math.min(3,sc*.025),`rgba(41,63,34,${.14*(1-fog)})`)}}
-     b=a;
-   }
- }
- // Natural, cached tree silhouettes: branching trunks, irregular crown outlines,
- // thousands of tiny leaf clusters and soft directional lighting.
- function makeTree(seed){const c=document.createElement('canvas');c.width=280;c.height=330;const q=c.getContext('2d');let k=seed*947;const rand=()=>rnd(++k);function oval(x,y,rx,ry,col){q.beginPath();q.ellipse(x,y,rx,ry,0,0,Math.PI*2);q.fillStyle=col;q.fill()}
-   let root=137+(rand()-.5)*22;let g=q.createLinearGradient(root-9,0,root+10,0);g.addColorStop(0,'#43483a');g.addColorStop(.55,'#777360');g.addColorStop(1,'#b2a78a');q.beginPath();q.moveTo(root-7,326);q.bezierCurveTo(root-4,276,root-3,197,root+6,117);q.lineTo(root+10,117);q.bezierCurveTo(root+6,203,root+5,285,root+9,326);q.closePath();q.fillStyle=g;q.fill();
-   const lobes=[];for(let i=0;i<12;i++){const ang=i*2.399,rr=24+rand()*66,cx=140+Math.cos(ang)*rr,cy=123+Math.sin(ang)*rr*.76;lobes.push({x:cx,y:cy,rx:32+rand()*42,ry:33+rand()*37});q.strokeStyle=i%2?'#656657':'#565846';q.lineWidth=2.5+rand()*4;q.beginPath();q.moveTo(root+3,244-rand()*70);q.quadraticCurveTo(root+5,cy+46,cx,cy);q.stroke()}
-   // Crown is formed by many semi-transparent clusters, not flat geometric lobes.
-   lobes.sort((a,b)=>b.y-a.y);for(let i=0;i<lobes.length;i++){let l=lobes[i];for(let n=0;n<155;n++){let a=rand()*Math.PI*2,r=Math.sqrt(rand()),x=l.x+Math.cos(a)*l.rx*r,y=l.y+Math.sin(a)*l.ry*r;let size=2.5+rand()*9.5,shade=rand(),sun=(1-y/330)*.5+(x/280)*.35;let R=29+shade*38+sun*33,G=50+shade*51+sun*30,B=27+shade*22+sun*18;oval(x,y,size,size*(.6+rand()*.45),`rgb(${R|0},${G|0},${B|0})`);if(rand()>.68)oval(x+size*.2,y-size*.35,size*.42,size*.35,`rgba(${(R+31)|0},${(G+23)|0},${(B+14)|0},.62)`);}}
-   return c;
- }
- function makeCloud(seed){const c=document.createElement('canvas');c.width=420;c.height=135;const q=c.getContext('2d');for(let i=0;i<44;i++){let x=40+rnd(seed*59+i*4)*340,y=54+(rnd(seed*41+i*7)-.5)*52,rx=12+rnd(seed*34+i*13)*38,ry=rx*.43;const g=q.createRadialGradient(x,y,0,x,y,rx);g.addColorStop(0,'rgba(255,252,239,.30)');g.addColorStop(.4,'rgba(255,252,239,.17)');g.addColorStop(1,'rgba(255,252,239,0)');q.save();q.translate(x,y);q.scale(1,ry/rx);q.translate(-x,-y);q.fillStyle=g;q.fillRect(x-rx,y-rx,rx*2,rx*2);q.restore()}return c;}
- const trees=Array.from({length:9},(_,i)=>makeTree(i+21)),clouds=Array.from({length:5},(_,i)=>makeCloud(i+7));
- const grain=document.createElement('canvas');grain.width=160;grain.height=160;const gc=grain.getContext('2d'),grainData=gc.createImageData(160,160);for(let i=0;i<grainData.data.length;i+=4){let x=rnd(i*19);grainData.data[i]=grainData.data[i+1]=grainData.data[i+2]=x>.5?255:0;grainData.data[i+3]=Math.round(9*Math.abs(x-.5)*2)}gc.putImageData(grainData,0,0);
- function tree(z,side,seed){let off=side*(8.5+rnd(seed+2)*17),x=center(z)+off;let p=project(x,z),sc=focal/(z-camZ);if(p[0]<-sc*10||p[0]>W+sc*10||p[1]>H+sc*4)return;let h=(4.7+rnd(seed+6)*4.8)*sc,w=h*(.66+rnd(seed+9)*.21),fog=clamp((z-camZ-50)/300,0,.66);ellipse(p[0]+w*.35,p[1]+h*.009,w*.72,h*.045,`rgba(35,47,29,${.17*(1-fog)})`);ellipse(p[0]+w*.14,p[1]+h*.004,w*.31,h*.025,`rgba(23,39,25,${.21*(1-fog)})`);ctx.globalAlpha=1-fog*.40;ctx.drawImage(trees[Math.abs(Math.floor(seed))%trees.length],p[0]-w*.5,p[1]-h,w,h);ctx.globalAlpha=1;
- }
- function reflector(z,side){const p=ground(side*5.0,z),q=ground(side*5.0,z,.85),sc=focal/(z-camZ);if(sc<.7||p[1]>H+50||p[0]<-40||p[0]>W+40)return;poly([[p[0]-sc*.045,p[1]],[p[0]+sc*.045,p[1]],[q[0]+sc*.045,q[1]],[q[0]-sc*.045,q[1]]],'#c8c6b3');line([[q[0]-sc*.04,q[1]+sc*.09],[q[0]+sc*.04,q[1]+sc*.09]],side>0?'#efc86e':'#ece8d8',Math.max(.6,sc*.13));}
- function scenery(){const list=[];for(let z=Math.ceil((camZ+4)/13)*13;z<camZ+280;z+=13){for(const side of [-1,1]){const seed=Math.round(z/13)*3+side+600;if(rnd(seed)>.32)list.push({z:z+rnd(seed+7)*9,side,seed,type:'tree'})}}for(let z=Math.ceil((camZ+4)/15)*15;z<camZ+240;z+=15)for(const side of [-1,1])list.push({z,side,type:'post'});list.sort((a,b)=>b.z-a.z);for(const item of list)item.type==='tree'?tree(item.z,item.side,item.seed):reflector(item.z,item.side);}
- function trajectory(){if(!showPath)return;let begin=windshield?5:3,end=67;const ptsL=[],ptsR=[],pts=[];for(let d=begin;d<=end;d+=1.1){let w=.49+d*.001;ptsL.push(ground(1.87-w,ego+d,.035));ptsR.push(ground(1.87+w,ego+d,.035));pts.push(ground(1.87,ego+d,.044))}let grad=ctx.createLinearGradient(0,horizon,0,H);grad.addColorStop(0,'rgba(97,220,159,.12)');grad.addColorStop(1,'rgba(87,221,156,.42)');poly(ptsL.concat(ptsR.reverse()),grad);line(ptsL,'rgba(164,244,190,.75)',1.4);line(ptsR,'rgba(164,244,190,.75)',1.4);line(pts,'rgba(197,255,216,.8)',Math.max(1,W/650));for(let d=begin+5;d<end;d+=6){const p=ground(1.87,ego+d,.045),sc=focal/(ego+d-camZ);ellipse(p[0],p[1],clamp(sc*.035,1,3),clamp(sc*.014,.65,1.8),'rgba(228,255,237,.9)')}}
- // Project a detailed vehicle mesh. Rear, glass, lamps and bumper are drawn
- // using the same world-space camera as the road; no external 3D assets.
- function vehicle(z,lane,color,isEgo=false,brake=false,scale=1){
-   const X=center(z)+lane,head=slope(z);let w=.96*scale,len=2.22*scale;
-   function pt(x,zz,y){return project(X+x+head*zz,z+zz,y*scale)}
-   function face(coords,col,stroke=null){let points=coords.map(p=>pt(...p));let fill=col;if(typeof col==='string'&&/^#[0-9a-f]{6}$/i.test(col)&&col!=='#25292d'&&col!=='#24272b'){const rgb=[parseInt(col.slice(1,3),16),parseInt(col.slice(3,5),16),parseInt(col.slice(5,7),16)];const ys=points.map(p=>p[1]);let y1=Math.min(...ys),y2=Math.max(...ys);if(y2-y1>2){const g=ctx.createLinearGradient(0,y1,0,y2);g.addColorStop(0,mix(rgb,[235,242,246],.11));g.addColorStop(.43,col);g.addColorStop(1,mix(rgb,[15,22,27],.18));fill=g;}}poly(points,fill,stroke,Math.max(.35,focal/(z-camZ)*.009))}
-   let p=pt(0,0,.0),sc=focal/Math.max(.5,z-camZ);if(p[0]<-sc*4||p[0]>W+sc*4||p[1]>H+sc*2)return;
-   // Soft contact shadow beneath vehicle and tires.
-   face([[-w*1.13,-len-0.32,.012],[w*1.19,-len-0.28,.012],[w*1.24,len+.38,.012],[-w*1.06,len+.38,.012]],'rgba(19,24,28,.26)');
-   for(const side of [-1,1])for(const zz of [-1.46,1.42]){const tx=side*w*.96;face([[tx-side*.13,zz-.34,.03],[tx+side*.16,zz-.34,.03],[tx+side*.16,zz+.33,.03],[tx-side*.13,zz+.33,.03]],'#24272b');face([[tx,zz-.33,.04],[tx,zz+.33,.04],[tx,zz+.33,.54],[tx,zz-.33,.54]],'#25292d')}
-   const rear=-len,front=len;const base=.40,shoulder=.95;
-   const dark=color[0],mid=color[1],light=color[2];
-   face([[-w,rear,base],[-w,front,base],[-w,front-.24,shoulder],[-w,rear+.08,shoulder]],dark);
-   face([[w,rear,base],[w,front,base],[w,front-.24,shoulder],[w,rear+.08,shoulder]],mid);
-   face([[-w,rear+.08,shoulder],[w,rear+.08,shoulder],[w,front-.24,shoulder],[-w,front-.24,shoulder]],light);
-   // Windshield, tapered cabin, panoramic roof and rear glass.
-   const cabW=w*.78,roofZ1=-.94*scale,roofZ2=.76*scale;
-   face([[-cabW,roofZ2,1.54],[cabW,roofZ2,1.54],[w*.82,1.53*scale,.98],[-w*.82,1.53*scale,.98]],'#344d59');
-   face([[-w*.88,-1.54*scale,.97],[-cabW,roofZ1,1.54],[-cabW,roofZ2,1.54],[-w*.82,1.53*scale,.98]],'#354952');
-   face([[w*.88,-1.54*scale,.97],[cabW,roofZ1,1.54],[cabW,roofZ2,1.54],[w*.82,1.53*scale,.98]],'#465f69');
-   face([[-cabW,roofZ1,1.54],[cabW,roofZ1,1.54],[cabW,roofZ2,1.54],[-cabW,roofZ2,1.54]],light);
-   face([[-cabW*.85,roofZ1+.19,1.545],[cabW*.85,roofZ1+.19,1.545],[cabW*.85,roofZ2-.17,1.545],[-cabW*.85,roofZ2-.17,1.545]],'#394d59');
-   face([[-w*.88,-1.54*scale,.99],[w*.88,-1.54*scale,.99],[cabW,roofZ1,1.54],[-cabW,roofZ1,1.54]],'#293d48');
-   face([[-w*.70,-1.50*scale,1.01],[w*.70,-1.50*scale,1.01],[cabW*.85,roofZ1-.045,1.43],[-cabW*.85,roofZ1-.045,1.43]],'#47606c');
-   face([[-w*.68,-1.51*scale,1.025],[w*.64,-1.51*scale,1.025],[cabW*.83,roofZ1-.08,1.38],[-cabW*.83,roofZ1-.08,1.38]],'rgba(151,184,198,.15)');
-   // The rear panel is last to keep tail-light geometry visible.
-   const R=rear-.012;
-   face([[-w*.88,R,.35],[w*.88,R,.35],[w,R,.83],[w*.88,rear+.08,1.00],[-w*.88,rear+.08,1.00],[-w,R,.83]],mid);
-   face([[-w*.84,R-.012,.39],[w*.84,R-.012,.39],[w*.91,R-.012,.53],[-w*.91,R-.012,.53]],'#343b40');
-   face([[-w*.89,R-.014,.84],[w*.89,R-.014,.84],[w*.89,R-.014,.88],[-w*.89,R-.014,.88]],dark);
-   for(const side of [-1,1]){let a=side*w*.86,b=side*w*.42;face([[a,R-.025,.72],[b,R-.025,.72],[b,R-.025,.84],[a,R-.025,.86]],brake?'#ff6855':'#9d353b');face([[a,R-.027,.77],[b,R-.027,.77],[b,R-.027,.81],[a,R-.027,.83]],brake?'#ffd3bd':'#e46f63');}
-   face([[-w*.24,R-.03,.57],[w*.24,R-.03,.57],[w*.24,R-.03,.72],[-w*.24,R-.03,.72]],'#e2e0cb');
-   if(sc>17){face([[-w*.16,R-.035,.62],[w*.16,R-.035,.62],[w*.16,R-.035,.65],[-w*.16,R-.035,.65]],'#737773');const topA=pt(-w*.65,roofZ1-.035,1.54),topB=pt(w*.65,roofZ1-.035,1.54);line([topA,topB],'rgba(255,255,255,.35)',Math.max(.6,sc*.022));}
-   if(isEgo&&showPath){const a=pt(-w*1.18,rear-.2,.06),b=pt(w*1.18,rear-.2,.06),c=pt(w*1.18,rear-.55,.06),d=pt(-w*1.18,rear-.55,.06);line([a,d,c,b],'rgba(163,245,193,.65)',1.4)}
- }
- function hood(){let g=ctx.createLinearGradient(0,H*.83,0,H);g.addColorStop(0,'#9daeb5');g.addColorStop(.4,'#536b78');g.addColorStop(1,'#263945');poly([[W*.03,H],[W*.15,H*.95],[W*.37,H*.875],[W*.63,H*.875],[W*.85,H*.95],[W*.97,H]],g);line([[W*.15,H*.95],[W*.37,H*.875],[W*.63,H*.875],[W*.85,H*.95]],'rgba(219,231,232,.64)',1.5)}
- function render(){
-   ctx.setTransform(ratio,0,0,ratio,0,0);ego=18.1*t+8*Math.sin(t*.18);velocity=18.1+1.44*Math.cos(t*.18);gap=38+9*Math.sin(t*.22+.7);heading=slope(ego+.8);camZ=ego-(windshield?0:12);camX=center(ego)+1.87+heading*(camZ-ego);eye=windshield?1.48:4.15;horizon=H*(windshield?.43:.385);focal=Math.min(W*.86,H*1.37);
-   sky();road();scenery();trajectory();
-   const cars=[{z:ego+gap,l:1.87,c:['#636a6e','#a5adb1','#c8d0d0'],b:Math.sin(t*.22+.7)<-.75},{z:ego+94+Math.sin(t*.19)*13,l:1.87,c:['#414953','#647783','#9caeb5']},{z:ego+12+((t*5.8+35)%117),l:-1.87,c:['#572c2a','#954f46','#c5816d']},{z:ego+172,l:-1.87,c:['#6b665b','#b3a58e','#d6c7ac']}];if(!windshield)cars.push({z:ego,l:1.87,c:['#293e4c','#526e80','#9aadb6'],ego:true});cars.sort((a,b)=>b.z-a.z);cars.forEach(o=>vehicle(o.z,o.l,o.c,!!o.ego,!!o.b));if(windshield)hood();
-   // A restrained optical vignette gives the camera view some depth.
-   const vg=ctx.createRadialGradient(W*.50,H*.52,H*.27,W*.50,H*.52,Math.max(W,H)*.69);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(20,34,42,.20)');ctx.fillStyle=vg;ctx.fillRect(0,0,W,H);ctx.fillStyle=ctx.createPattern(grain,'repeat');ctx.fillRect(0,0,W,H);
-   speedEl.textContent=Math.round(velocity*2.23694);stateEl.textContent=Math.abs(slope(ego+28)-slope(ego))>.085?'Following road curve':'Lane following';gapEl.textContent='Lead car '+Math.round(gap)+' m';
- }
- function visible(){return inView&&!document.hidden&&!document.getElementById('panel-mlx').hidden}
- function tick(now){raf=0;if(paused||!visible()){last=0;return}if(last)t+=Math.min(.05,(now-last)/1000);last=now;render();raf=requestAnimationFrame(tick)}
- function sync(){play.textContent=paused?'Play':'Pause';play.setAttribute('aria-label',paused?'Play driving animation':'Pause driving animation');if(!paused&&visible()&&!raf){last=0;raf=requestAnimationFrame(tick)}else if((paused||!visible())&&raf){cancelAnimationFrame(raf);raf=0;last=0}}
- function resize(){const r=stage.getBoundingClientRect();if(r.width<2||r.height<2)return;W=r.width;H=r.height;ratio=Math.min(2,window.devicePixelRatio||1);canvas.width=Math.round(W*ratio);canvas.height=Math.round(H*ratio);render();sync()}
- play.addEventListener('click',()=>{paused=!paused;sync()});reset.addEventListener('click',()=>{t=0;last=0;render();sync()});camera.addEventListener('click',()=>{windshield=!windshield;camera.textContent=windshield?'Chase view':'Windshield';camera.setAttribute('aria-pressed',String(windshield));camera.setAttribute('aria-label',windshield?'Switch to chase view':'Switch to windshield view');viewLabel.textContent=windshield?'WINDSHIELD':'CHASE VIEW';render()});pathBtn.addEventListener('click',()=>{showPath=!showPath;pathBtn.setAttribute('aria-pressed',String(showPath));render()});
- if('ResizeObserver'in window)new ResizeObserver(resize).observe(stage);else window.addEventListener('resize',resize);
- if('IntersectionObserver'in window)new IntersectionObserver(entries=>{inView=entries[0].isIntersecting;sync()},{threshold:.01}).observe(stage);
- new MutationObserver(()=>{if(!document.getElementById('panel-mlx').hidden)resize();sync()}).observe(document.getElementById('panel-mlx'),{attributes:true,attributeFilter:['hidden']});document.addEventListener('visibilitychange',sync);reduce.addEventListener?.('change',e=>{if(e.matches)paused=true;sync()});resize();sync();
+const canvas=document.getElementById('vla-canvas'),stage=document.getElementById('vla-stage');
+if(!canvas||!stage)return;
+const ctx=canvas.getContext('2d');
+const playBtn=document.getElementById('vla-play'),camBtn=document.getElementById('vla-camera'),candBtn=document.getElementById('vla-candidates');
+const promptText=document.getElementById('vla-prompt-text'),viewLabel=document.getElementById('vla-view-label'),speedEl=document.getElementById('vla-speed'),stateEl=document.getElementById('vla-state'),tokensEl=document.getElementById('vla-action-tokens');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let W=800,H=450,ratio=1,t=0,last=0,raf=0,paused=reduce.matches,windshield=false,showCandidates=true,inView=true;
+let mode='follow',egoLane=1.85,targetLane=1.85;
+
+const prompts={
+  follow:{text:'"Maintain safe headway behind lead vehicle."',targetLane:1.85,speedBase:18.5},
+  curve:{text:'"Modulate speed smoothly for upcoming curve."',targetLane:1.85,speedBase:15.2},
+  merge:{text:'"Check left lane clearance and execute smooth lane change."',targetLane:-1.85,speedBase:20.4}
+};
+
+document.querySelectorAll('[data-vla-mode]').forEach(btn=>btn.addEventListener('click',()=>{
+  mode=btn.dataset.vlaMode;
+  document.querySelectorAll('[data-vla-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+  promptText.textContent=prompts[mode].text;
+  targetLane=prompts[mode].targetLane;
+  render();
+}));
+
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const center=z=>22*Math.sin(z/96)+11*Math.sin(z/48+0.5);
+const slope=z=>22/96*Math.cos(z/96)+11/48*Math.cos(z/48+0.5);
+let ego=0,camZ=0,camX=0,heading=0,eye=3.9,horizon=180,focal=600;
+
+function project(x,z,y=0){const d=Math.max(.2,z-camZ);return [W/2+focal*(x-camX-heading*d)/d,horizon+focal*(eye-y)/d]}
+const ground=(off,z,y=0)=>project(center(z)+off,z,y);
+function poly(pts,fill,stroke,w=1){ctx.beginPath();ctx.moveTo(pts[0][0],pts[0][1]);for(let i=1;i<pts.length;i++)ctx.lineTo(pts[i][0],pts[i][1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=w;ctx.stroke()}}
+function line(pts,col,w,dash=[]){ctx.save();ctx.beginPath();ctx.setLineDash(dash);ctx.moveTo(pts[0][0],pts[0][1]);for(let i=1;i<pts.length;i++)ctx.lineTo(pts[i][0],pts[i][1]);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke();ctx.restore()}
+
+function drawBackdrop(){
+  const sky=ctx.createLinearGradient(0,0,0,horizon);
+  sky.addColorStop(0,'#131b26');sky.addColorStop(.55,'#233346');sky.addColorStop(1,'#3a4d5c');
+  ctx.fillStyle=sky;ctx.fillRect(0,0,W,horizon+4);
+  // Distant horizon ridge
+  const ridge=[[0,horizon+2]];
+  for(let i=0;i<=40;i++){const x=i/40*W;ridge.push([x,horizon-8-14*Math.sin(i*.28+heading*3)-7*Math.cos(i*.62)])}
+  ridge.push([W,horizon+2]);poly(ridge,'#1d2935');
+  const gnd=ctx.createLinearGradient(0,horizon,0,H);
+  gnd.addColorStop(0,'#1b242c');gnd.addColorStop(1,'#10151b');
+  ctx.fillStyle=gnd;ctx.fillRect(0,horizon,W,H-horizon);
+  // Subtle spatial grid lines on ground for ML/VLA feel
+  ctx.strokeStyle='rgba(107,140,255,0.08)';ctx.lineWidth=1;
+  for(let z=Math.ceil((camZ+8)/12)*12;z<camZ+180;z+=12){
+    const l=ground(-18,z),r=ground(18,z);
+    if(l[1]<H&&l[1]>horizon){ctx.beginPath();ctx.moveTo(l[0],l[1]);ctx.lineTo(r[0],r[1]);ctx.stroke()}
+  }
+}
+
+function drawRoad(){
+  const near=camZ+2,far=camZ+220,step=3.2;
+  for(let b=far;b>near;b-=step){
+    const a=Math.max(near,b-step),fog=clamp((a-camZ)/210,0,.85);
+    const roadCol=`rgba(${Math.round(38+fog*16)},${Math.round(45+fog*18)},${Math.round(54+fog*20)},1)`;
+    poly([ground(-4.2,a),ground(4.2,a),ground(4.2,b),ground(-4.2,b)],roadCol);
+    // Road edges
+    const edgeA=`rgba(142,164,196,${0.5*(1-fog)})`;
+    poly([ground(-3.8,a),ground(-3.68,a),ground(-3.68,b),ground(-3.8,b)],edgeA);
+    poly([ground(3.68,a),ground(3.8,a),ground(3.8,b),ground(3.68,b)],edgeA);
+    // Center dashes
+    if(Math.floor(a/8)%2===0){
+      poly([ground(-.06,a),ground(.06,a),ground(.06,b),ground(-.06,b)],`rgba(220,232,248,${0.55*(1-fog)})`);
+    }
+  }
+}
+
+function drawTrajectories(){
+  const startD=windshield?4.5:2.5,endD=62;
+  // Multi-modal candidate trajectories (muted blue/slate)
+  if(showCandidates){
+    [-1.4, -0.6, 0.7, 1.5].forEach((offset,idx)=>{
+      const pts=[];
+      for(let d=startD;d<=endD;d+=2.5){
+        const k=clamp((d-startD)/45,0,1);
+        const lane=egoLane+(targetLane-egoLane)*k + offset*Math.sin(k*Math.PI*.85);
+        pts.push(ground(lane,ego+d,.06));
+      }
+      line(pts,'rgba(107,140,255,0.28)',1.2,[4,5]);
+    });
+  }
+  // Optimal VLA selected trajectory ribbon + waypoint nodes
+  const ptsL=[],ptsR=[],ptsC=[];
+  for(let d=startD;d<=endD;d+=1.6){
+    const k=clamp((d-startD)/38,0,1);
+    const smoothK=k*k*(3-2*k);
+    const lane=egoLane+(targetLane-egoLane)*smoothK;
+    const hw=.46;
+    ptsL.push(ground(lane-hw,ego+d,.05));
+    ptsR.push(ground(lane+hw,ego+d,.05));
+    ptsC.push(ground(lane,ego+d,.06));
+  }
+  const grad=ctx.createLinearGradient(0,horizon,0,H);
+  grad.addColorStop(0,'rgba(110,240,168,0.06)');
+  grad.addColorStop(1,'rgba(110,240,168,0.34)');
+  poly(ptsL.concat(ptsR.reverse()),grad);
+  line(ptsL,'rgba(110,240,168,0.72)',1.4);
+  line(ptsR,'rgba(110,240,168,0.72)',1.4);
+  line(ptsC,'rgba(210,255,230,0.9)',1.8);
+  // Waypoint dots along optimal trajectory
+  for(let i=2;i<ptsC.length;i+=4){
+    const p=ptsC[i];
+    ctx.beginPath();ctx.arc(p[0],p[1],2.6,0,Math.PI*2);ctx.fillStyle='#ffffff';ctx.fill();
+    ctx.beginPath();ctx.arc(p[0],p[1],5.2,0,Math.PI*2);ctx.strokeStyle='rgba(110,240,168,0.65)';ctx.lineWidth=1;ctx.stroke();
+  }
+}
+
+function drawCar(z,lane,isEgo=false,tag=''){
+  const X=center(z)+lane,d=z-camZ;if(d<1.2||d>180)return;
+  const sc=focal/d,w=.92,h=1.32;
+  const bl=project(X-w,z,0),br=project(X+w,z,0),tl=project(X-w*.82,z,h),tr=project(X+w*.82,z,h);
+  const ml=project(X-w,z,.68),mr=project(X+w,z,.68);
+  // Shadow
+  poly([project(X-w*1.12,z,.02),project(X+w*1.12,z,.02),project(X+w*1.12,z+2.2,.02),project(X-w*1.12,z+2.2,.02)],'rgba(0,0,0,0.42)');
+  // Body
+  poly([bl,br,mr,ml],isEgo?'#2b4466':'#4b5a69',isEgo?'#7ea6e0':'#8ea1b2',1);
+  poly([ml,mr,tr,tl],isEgo?'#1b2c42':'#283440','#7d94a8',1);
+  // Taillights
+  const lt1=project(X-w*.86,z,.58),lt2=project(X-w*.42,z,.58),rt1=project(X+w*.42,z,.58),rt2=project(X+w*.86,z,.58);
+  line([lt1,lt2],'#ff5e57',Math.max(2,sc*.07));line([rt1,rt2],'#ff5e57',Math.max(2,sc*.07));
+  // 3D Perception Bounding Box on lead/traffic cars
+  if(!isEgo&&tag){
+    const pad=Math.max(4,sc*.12);
+    const x1=bl[0]-pad,y1=tl[1]-pad,bw=(br[0]-bl[0])+pad*2,bh=(bl[1]-tl[1])+pad*1.4;
+    ctx.strokeStyle='rgba(107,140,255,0.85)';ctx.lineWidth=1.3;ctx.strokeRect(x1,y1,bw,bh);
+    ctx.fillStyle='rgba(36,71,212,0.88)';ctx.fillRect(x1,y1-15,Math.max(54,tag.length*6.4),15);
+    ctx.fillStyle='#fff';ctx.font='600 9px ui-monospace,monospace';ctx.fillText(tag,x1+4,y1-4);
+  }
+}
+
+function render(){
+  ctx.setTransform(ratio,0,0,ratio,0,0);
+  const cfg=prompts[mode];
+  const spd=cfg.speedBase+1.1*Math.sin(t*.4);
+  ego=spd*t;
+  egoLane+=(targetLane-egoLane)*0.06;
+  heading=slope(ego+1.2);
+  camZ=ego-(windshield?0:11);
+  camX=center(ego)+egoLane+heading*(camZ-ego);
+  eye=windshield?1.42:3.85;
+  horizon=H*(windshield?.44:.39);
+  focal=Math.min(W*.88,H*1.35);
+
+  drawBackdrop();drawRoad();drawTrajectories();
+  const leadGap=36+5*Math.sin(t*.35);
+  const cars=[
+    {z:ego+leadGap,lane:1.85,tag:`LEAD ${Math.round(leadGap)}m`},
+    {z:ego+88,lane:-1.85,tag:'VEH 0.94'}
+  ];
+  if(!windshield)cars.push({z:ego,lane:egoLane,ego:true});
+  cars.sort((a,b)=>b.z-a.z);
+  cars.forEach(c=>drawCar(c.z,c.lane,!!c.ego,c.tag));
+
+  const curv=(slope(ego+24)-slope(ego));
+  const steer=(curv*1.4+(targetLane-egoLane)*0.08).toFixed(2);
+  const accel=(0.15*Math.cos(t*.4)).toFixed(1);
+  speedEl.textContent=Math.round(spd*2.23694);
+  stateEl.textContent=Math.abs(targetLane-egoLane)>.2?'Executing lane change · 6.4s':'Trajectory locked · 6.4s';
+  tokensEl.textContent=`steer ${steer>=0?'+':''}${steer} rad · accel ${accel>=0?'+':''}${accel} m/s²`;
+}
+
+function visible(){return inView&&!document.hidden&&!document.getElementById('panel-mlx').hidden}
+function tick(now){raf=0;if(paused||!visible()){last=0;return}if(last)t+=Math.min(.05,(now-last)/1000);last=now;render();raf=requestAnimationFrame(tick)}
+function sync(){playBtn.textContent=paused?'Play':'Pause';if(!paused&&visible()&&!raf){last=0;raf=requestAnimationFrame(tick)}else if((paused||!visible())&&raf){cancelAnimationFrame(raf);raf=0;last=0}}
+function resize(){const r=stage.getBoundingClientRect();if(r.width<2||r.height<2)return;W=r.width;H=r.height;ratio=Math.min(2,window.devicePixelRatio||1);canvas.width=Math.round(W*ratio);canvas.height=Math.round(H*ratio);render();sync()}
+
+playBtn.addEventListener('click',()=>{paused=!paused;sync()});
+camBtn.addEventListener('click',()=>{windshield=!windshield;camBtn.textContent=windshield?'Chase view':'Windshield';camBtn.setAttribute('aria-pressed',String(windshield));viewLabel.textContent=windshield?'WINDSHIELD':'CHASE';render()});
+candBtn.addEventListener('click',()=>{showCandidates=!showCandidates;candBtn.setAttribute('aria-pressed',String(showCandidates));render()});
+if('ResizeObserver'in window)new ResizeObserver(resize).observe(stage);else window.addEventListener('resize',resize);
+if('IntersectionObserver'in window)new IntersectionObserver(e=>{inView=e[0].isIntersecting;sync()},{threshold:.01}).observe(stage);
+new MutationObserver(()=>{if(!document.getElementById('panel-mlx').hidden)resize();sync()}).observe(document.getElementById('panel-mlx'),{attributes:true,attributeFilter:['hidden']});
+document.addEventListener('visibilitychange',sync);
+resize();sync();
 })();
 </script>
+
+<!-- 02: openpilot / FrogPilot On-Road Canvas UI with Stop-Sign CV -->
 <script>
-(()=>{const stage=document.getElementById('op-stage'),button=document.getElementById('op-pause');if(!stage||!button)return;const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');let paused=reduce.matches;function sync(){stage.dataset.paused=String(paused);button.textContent=paused?'Play':'Pause';button.setAttribute('aria-pressed',String(paused));button.disabled=reduce.matches;}button.addEventListener('click',()=>{paused=!paused;sync()});reduce.addEventListener?.('change',e=>{paused=e.matches;sync()});sync();})();
+(()=>{
+const canvas=document.getElementById('op-canvas'),stage=document.getElementById('op-stage');
+if(!canvas||!stage)return;
+const ctx=canvas.getContext('2d');
+const pauseBtn=document.getElementById('op-pause'),stopBtn=document.getElementById('op-trigger-stop');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let W=800,H=450,ratio=1,t=0,last=0,raf=0,paused=reduce.matches,inView=true;
+let egoZ=0,speed=20.1,stopSignZ=135,stopHold=0;
+
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const roadX=z=>18*Math.sin(z/85)+8*Math.sin(z/42+1.1);
+const roadSlope=z=>18/85*Math.cos(z/85)+8/42*Math.cos(z/42+1.1);
+
+function render(){
+  ctx.setTransform(ratio,0,0,ratio,0,0);
+  const horizon=H*0.42,focal=Math.min(W*.82,H*1.28),eye=1.45;
+  const heading=roadSlope(egoZ+2);
+  const camX=roadX(egoZ)+1.85;
+  function proj(x,z,y=0){const d=Math.max(.2,z-egoZ);return [W/2+focal*(x-camX-heading*d)/d,horizon+focal*(eye-y)/d]}
+  const gnd=(off,z,y=0)=>proj(roadX(z)+off,z,y);
+
+  // Sky & hills
+  const sky=ctx.createLinearGradient(0,0,0,horizon);
+  sky.addColorStop(0,'#2c414f');sky.addColorStop(.65,'#69808a');sky.addColorStop(1,'#b8c2b9');
+  ctx.fillStyle=sky;ctx.fillRect(0,0,W,horizon+2);
+  const land=ctx.createLinearGradient(0,horizon,0,H);
+  land.addColorStop(0,'#3b4b3d');land.addColorStop(1,'#1e2a23');
+  ctx.fillStyle=land;ctx.fillRect(0,horizon,W,H-horizon);
+
+  // Road surface & lane lines
+  const near=egoZ+1.6,far=egoZ+190,step=3;
+  for(let b=far;b>near;b-=step){
+    const a=Math.max(near,b-step),fog=clamp((a-egoZ)/180,0,.85);
+    const p1=gnd(-4.1,a),p2=gnd(4.1,a),p3=gnd(4.1,b),p4=gnd(-4.1,b);
+    ctx.beginPath();ctx.moveTo(p1[0],p1[1]);ctx.lineTo(p2[0],p2[1]);ctx.lineTo(p3[0],p3[1]);ctx.lineTo(p4[0],p4[1]);ctx.closePath();
+    ctx.fillStyle=`rgb(${Math.round(46+fog*75)},${Math.round(50+fog*78)},${Math.round(52+fog*75)})`;ctx.fill();
+    // Dashed center
+    if(Math.floor(a/9)%2===0){
+      const d1=gnd(-.06,a),d2=gnd(.06,a),d3=gnd(.06,b),d4=gnd(-.06,b);
+      ctx.beginPath();ctx.moveTo(d1[0],d1[1]);ctx.lineTo(d2[0],d2[1]);ctx.lineTo(d3[0],d3[1]);ctx.lineTo(d4[0],d4[1]);ctx.closePath();
+      ctx.fillStyle=`rgba(235,238,225,${0.7*(1-fog)})`;ctx.fill();
+    }
+  }
+
+  // Detected lane boundaries (openpilot blue/white lines)
+  const leftLane=[],rightLane=[];
+  for(let d=3;d<=95;d+=3){leftLane.push(gnd(0.05,egoZ+d,.02));rightLane.push(gnd(3.65,egoZ+d,.02))}
+  [leftLane,rightLane].forEach(pts=>{
+    ctx.beginPath();ctx.moveTo(pts[0][0],pts[0][1]);pts.forEach(p=>ctx.lineTo(p[0],p[1]));
+    ctx.strokeStyle='rgba(79,140,255,0.85)';ctx.lineWidth=2.4;ctx.stroke();
+  });
+
+  // Iconic openpilot glowing green driving path ribbon
+  const leadGap=38+6*Math.sin(t*.4);
+  const pathMax=Math.min(leadGap-2,stopSignZ>egoZ+4?Math.min(65,stopSignZ-egoZ-2):65);
+  const pL=[],pR=[];
+  for(let d=2.4;d<=Math.max(6,pathMax);d+=1.8){
+    const hw=0.82*(1-d/110);
+    pL.push(gnd(1.85-hw,egoZ+d,.03));
+    pR.push(gnd(1.85+hw,egoZ+d,.03));
+  }
+  if(pL.length>1){
+    const pGrad=ctx.createLinearGradient(0,horizon,0,H);
+    pGrad.addColorStop(0,'rgba(59,232,122,0.12)');
+    pGrad.addColorStop(1,'rgba(59,232,122,0.62)');
+    ctx.beginPath();ctx.moveTo(pL[0][0],pL[0][1]);
+    pL.forEach(p=>ctx.lineTo(p[0],p[1]));
+    pR.reverse().forEach(p=>ctx.lineTo(p[0],p[1]));
+    ctx.closePath();ctx.fillStyle=pGrad;ctx.fill();
+    ctx.strokeStyle='rgba(154,255,190,0.85)';ctx.lineWidth=1.5;ctx.stroke();
+  }
+
+  // Lead vehicle + openpilot chevron
+  const lz=egoZ+leadGap,lx=roadX(lz)+1.85,lsc=focal/leadGap;
+  const lb=proj(lx,lz,0),lt=proj(lx,lz,1.35);
+  const cw=lsc*.92,ch=lb[1]-lt[1];
+  ctx.fillStyle='rgba(10,16,18,0.45)';ctx.beginPath();ctx.ellipse(lb[0],lb[1]+2,cw*1.1,ch*.16,0,0,Math.PI*2);ctx.fill();
+  ctx.fillStyle='#8c9aa0';ctx.fillRect(lb[0]-cw,lt[1]+ch*.35,cw*2,ch*.65);
+  ctx.fillStyle='#3b4d56';ctx.fillRect(lb[0]-cw*.78,lt[1],cw*1.56,ch*.42);
+  ctx.fillStyle='#ff5b4d';ctx.fillRect(lb[0]-cw*.88,lt[1]+ch*.52,cw*.36,ch*.12);ctx.fillRect(lb[0]+cw*.52,lt[1]+ch*.52,cw*.36,ch*.12);
+  // Lead chevron
+  const chevY=lt[1]-Math.max(10,lsc*.35),chevS=clamp(lsc*.26,7,18);
+  ctx.beginPath();ctx.moveTo(lb[0]-chevS,chevY-chevS*.7);ctx.lineTo(lb[0]+chevS,chevY-chevS*.7);ctx.lineTo(lb[0],chevY+chevS*.6);ctx.closePath();
+  ctx.fillStyle=leadGap<34?'#ff5b4d':'#f0a830';ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.2;ctx.stroke();
+
+  // Stop Sign + CV Bounding Box (FrogPilot-Resources)
+  const stopDist=stopSignZ-egoZ;
+  let stopDetected=false;
+  if(stopDist>4&&stopDist<95){
+    const sx=roadX(stopSignZ)+4.55,base=proj(sx,stopSignZ,0),top=proj(sx,stopSignZ,2.2),ssc=focal/stopDist;
+    const r=clamp(ssc*.34,5,28);
+    // Pole
+    ctx.strokeStyle='#aeb5b0';ctx.lineWidth=Math.max(1.5,ssc*.05);ctx.beginPath();ctx.moveTo(base[0],base[1]);ctx.lineTo(top[0],top[1]);ctx.stroke();
+    // Octagon
+    ctx.beginPath();
+    for(let i=0;i<8;i++){const ang=Math.PI/8+i*Math.PI/4;const px=top[0]+Math.cos(ang)*r,py=top[1]+Math.sin(ang)*r;i?ctx.lineTo(px,py):ctx.moveTo(px,py)}
+    ctx.closePath();ctx.fillStyle='#c92a2a';ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=Math.max(1,r*.12);ctx.stroke();
+    // CV Detection Box when within 68m
+    if(stopDist<68){
+      stopDetected=true;
+      const pad=Math.max(5,r*.38);
+      ctx.strokeStyle='#ff4d42';ctx.lineWidth=2;ctx.strokeRect(top[0]-r-pad,top[1]-r-pad,(r+pad)*2,(r+pad)*2);
+      const label=`STOP 0.97 · ${Math.round(stopDist)}m`;
+      ctx.fillStyle='#c92a2a';ctx.fillRect(top[0]-r-pad,top[1]-r-pad-16,label.length*6.2+8,16);
+      ctx.fillStyle='#fff';ctx.font='bold 10px ui-monospace,monospace';ctx.fillText(label,top[0]-r-pad+4,top[1]-r-pad-4);
+    }
+  }
+
+  // openpilot / FrogPilot HUD Overlay
+  const pad=Math.max(12,W*.022);
+  // Top-left: Set Speed (MAX)
+  ctx.fillStyle='rgba(14,20,24,0.82)';ctx.strokeStyle='rgba(255,255,255,0.22)';ctx.lineWidth=1.5;
+  ctx.fillRect(pad,pad,56,64);ctx.strokeRect(pad,pad,56,64);
+  ctx.fillStyle='#3be87a';ctx.font='bold 10px ui-monospace,monospace';ctx.textAlign='center';ctx.fillText('MAX',pad+28,pad+18);
+  ctx.fillStyle='#fff';ctx.font='bold 26px Arial,sans-serif';ctx.fillText('50',pad+28,pad+50);
+
+  // Top-center: Current Speed
+  const mph=Math.round(speed*2.23694);
+  ctx.fillStyle='#fff';ctx.font='bold 42px Arial,sans-serif';ctx.fillText(String(mph),W/2,pad+36);
+  ctx.fillStyle='rgba(230,240,235,0.82)';ctx.font='11px ui-monospace,monospace';ctx.fillText('MPH',W/2,pad+52);
+
+  // Top-right: Engaged Steering Wheel Icon
+  const wx=W-pad-26,wy=pad+26;
+  ctx.save();ctx.translate(wx,wy);ctx.rotate(heading*2.4);
+  ctx.beginPath();ctx.arc(0,0,22,0,Math.PI*2);ctx.fillStyle='rgba(28,155,78,0.88)';ctx.fill();
+  ctx.strokeStyle='#fff';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(0,0,12,0,Math.PI*2);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(-11,0);ctx.lineTo(11,0);ctx.moveTo(0,0);ctx.lineTo(0,11);ctx.stroke();
+  ctx.restore();
+
+  // Stop-sign alert banner
+  if(stopDetected&&stopDist<52){
+    const bw=230,bh=30,bx=W/2-bw/2,by=H-pad-bh;
+    ctx.fillStyle='rgba(195,42,36,0.92)';ctx.fillRect(bx,by,bw,bh);
+    ctx.fillStyle='#fff';ctx.font='bold 11px ui-monospace,monospace';ctx.fillText(stopHold>0?'STOPPED AT STOP SIGN':'STOP SIGN DETECTED · SLOWING',W/2,by+19);
+  }
+  ctx.textAlign='left';
+}
+
+function stepSim(dt){
+  const stopDist=stopSignZ-egoZ;
+  if(stopHold>0){
+    stopHold-=dt;speed=0;
+    if(stopHold<=0)stopSignZ=egoZ+190;
+  }else if(stopDist<45&&stopDist>7){
+    const targetSpd=clamp((stopDist-7)*0.48,0,20.1);
+    speed+=(targetSpd-speed)*Math.min(1,dt*3.2);
+    if(stopDist<=9.5&&speed<1.5){speed=0;stopHold=1.6}
+  }else{
+    speed+=(20.1-speed)*Math.min(1,dt*1.5);
+  }
+  egoZ+=speed*dt;
+  if(stopSignZ<egoZ-10)stopSignZ=egoZ+180;
+}
+
+function visible(){return inView&&!document.hidden&&!document.getElementById('panel-openpilot').hidden}
+function tick(now){raf=0;if(paused||!visible()){last=0;return}const dt=last?Math.min(.05,(now-last)/1000):0;last=now;t+=dt;stepSim(dt);render();raf=requestAnimationFrame(tick)}
+function sync(){pauseBtn.textContent=paused?'Play':'Pause';pauseBtn.setAttribute('aria-pressed',String(paused));if(!paused&&visible()&&!raf){last=0;raf=requestAnimationFrame(tick)}else if((paused||!visible())&&raf){cancelAnimationFrame(raf);raf=0;last=0}}
+function resize(){const r=stage.getBoundingClientRect();if(r.width<2||r.height<2)return;W=r.width;H=r.height;ratio=Math.min(2,window.devicePixelRatio||1);canvas.width=Math.round(W*ratio);canvas.height=Math.round(H*ratio);render();sync()}
+
+pauseBtn.addEventListener('click',()=>{paused=!paused;sync()});
+stopBtn.addEventListener('click',()=>{stopSignZ=egoZ+62;stopHold=0;if(paused){paused=false;sync()}render()});
+if('ResizeObserver'in window)new ResizeObserver(resize).observe(stage);else window.addEventListener('resize',resize);
+if('IntersectionObserver'in window)new IntersectionObserver(e=>{inView=e[0].isIntersecting;sync()},{threshold:.01}).observe(stage);
+new MutationObserver(()=>{if(!document.getElementById('panel-openpilot').hidden)resize();sync()}).observe(document.getElementById('panel-openpilot'),{attributes:true,attributeFilter:['hidden']});
+document.addEventListener('visibilitychange',sync);
+resize();sync();
+})();
 </script>
 </body>
 </html>
